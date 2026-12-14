@@ -1,0 +1,158 @@
+@prefix rdf:    <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs:   <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl:    <http://www.w3.org/2002/07/owl#> .
+@prefix xsd:    <http://www.w3.org/2001/XMLSchema#> .
+@prefix schema: <https://schema.org/> .
+@prefix tp:     <http://example.org/travelplanner#> .
+
+# ---------------------------------------------------------------------------
+# Travel Planner ontology
+# Reuses Schema.org classes; adds the relations and cost fields that the
+# TravelPlanner benchmark data needs (Xie et al., 2024).
+# Change the tp: namespace to your own project URI before publishing.
+# ---------------------------------------------------------------------------
+
+<http://example.org/travelplanner> a owl:Ontology ;
+    rdfs:label "Travel Planner Ontology"@en ;
+    rdfs:comment "Schema for a knowledge-graph travel planner built on the TravelPlanner benchmark data, reusing Schema.org."@en .
+
+# ---- Reused Schema.org classes (declared so tools like Protege show them) ---
+
+schema:City              a owl:Class ; rdfs:isDefinedBy <https://schema.org/City> .
+schema:TouristAttraction a owl:Class ; rdfs:isDefinedBy <https://schema.org/TouristAttraction> .
+schema:Restaurant        a owl:Class ; rdfs:isDefinedBy <https://schema.org/Restaurant> .
+schema:Accommodation     a owl:Class ; rdfs:isDefinedBy <https://schema.org/Accommodation> .
+schema:Flight            a owl:Class ; rdfs:isDefinedBy <https://schema.org/Flight> .
+
+# ---- Own classes ------------------------------------------------------------
+
+tp:City a owl:Class ;
+    rdfs:subClassOf schema:City ;
+    rdfs:label "City"@en ;
+    rdfs:comment "A destination or origin city appearing in the data."@en .
+
+tp:Cuisine a owl:Class ;
+    rdfs:label "Cuisine"@en ;
+    rdfs:comment "A type of food a restaurant serves (e.g. Italian, Chinese)."@en .
+
+tp:GroundRoute a owl:Class ;
+    rdfs:label "Ground route"@en ;
+    rdfs:comment "A road journey between two cities, with duration, distance and cost."@en .
+
+tp:SelfDrivingRoute a owl:Class ; rdfs:subClassOf tp:GroundRoute ;
+    rdfs:label "Self-driving route"@en ;
+    rdfs:comment "Default occupancy is 5 people per car (TravelPlanner rule)."@en .
+
+tp:TaxiRoute a owl:Class ; rdfs:subClassOf tp:GroundRoute ;
+    rdfs:label "Taxi route"@en .
+
+tp:NearLink a owl:Class ;
+    rdfs:label "Near link"@en ;
+    rdfs:comment "A directed link between two attractions that lie within the distance threshold. Carries the distance. Replaces the review-overlap links of Pai et al. (2019)."@en .
+
+# ---- Object properties ------------------------------------------------------
+
+tp:locatedIn a owl:ObjectProperty ;
+    rdfs:subPropertyOf schema:containedInPlace ;
+    rdfs:label "located in"@en ;
+    rdfs:domain [ a owl:Class ;
+                  owl:unionOf ( schema:TouristAttraction schema:Restaurant schema:Accommodation ) ] ;
+    rdfs:range tp:City .
+
+tp:serves a owl:ObjectProperty ;
+    rdfs:label "serves"@en ;
+    rdfs:domain schema:Restaurant ;
+    rdfs:range tp:Cuisine .
+
+tp:near a owl:ObjectProperty , owl:SymmetricProperty ;
+    rdfs:label "near"@en ;
+    rdfs:comment "Two attractions within the distance threshold. Distance is stored on the matching tp:NearLink."@en ;
+    rdfs:domain schema:TouristAttraction ;
+    rdfs:range schema:TouristAttraction .
+
+tp:source a owl:ObjectProperty ;
+    rdfs:domain tp:NearLink ; rdfs:range schema:TouristAttraction .
+
+tp:target a owl:ObjectProperty ;
+    rdfs:domain tp:NearLink ; rdfs:range schema:TouristAttraction .
+
+tp:origin a owl:ObjectProperty ;
+    rdfs:label "origin"@en ;
+    rdfs:domain [ a owl:Class ; owl:unionOf ( schema:Flight tp:GroundRoute ) ] ;
+    rdfs:range tp:City .
+
+tp:destination a owl:ObjectProperty ;
+    rdfs:label "destination"@en ;
+    rdfs:domain [ a owl:Class ; owl:unionOf ( schema:Flight tp:GroundRoute ) ] ;
+    rdfs:range tp:City .
+
+# ---- Datatype properties: attractions ---------------------------------------
+# (schema:name, schema:latitude, schema:longitude, schema:address,
+#  schema:telephone and schema:url are reused directly from Schema.org.)
+
+# ---- Datatype properties: restaurants ---------------------------------------
+
+tp:averageCost a owl:DatatypeProperty ;
+    rdfs:label "average cost (USD per meal)"@en ;
+    rdfs:domain schema:Restaurant ; rdfs:range xsd:decimal .
+
+tp:ratingValue a owl:DatatypeProperty ;
+    rdfs:label "aggregate rating"@en ;
+    rdfs:domain [ a owl:Class ; owl:unionOf ( schema:Restaurant schema:Accommodation ) ] ;
+    rdfs:range xsd:decimal .
+
+# ---- Datatype properties: accommodations ------------------------------------
+
+tp:pricePerNight a owl:DatatypeProperty ;
+    rdfs:label "price per night (USD)"@en ;
+    rdfs:domain schema:Accommodation ; rdfs:range xsd:decimal .
+
+tp:roomType a owl:DatatypeProperty ;
+    rdfs:domain schema:Accommodation ; rdfs:range xsd:string .
+
+tp:houseRule a owl:DatatypeProperty ;
+    rdfs:comment "One house rule per value, e.g. 'No smoking'."@en ;
+    rdfs:domain schema:Accommodation ; rdfs:range xsd:string .
+
+tp:minimumNights a owl:DatatypeProperty ;
+    rdfs:domain schema:Accommodation ; rdfs:range xsd:integer .
+
+tp:maxOccupancy a owl:DatatypeProperty ;
+    rdfs:comment "If the group is larger, several rooms are needed (TravelPlanner rule)."@en ;
+    rdfs:domain schema:Accommodation ; rdfs:range xsd:integer .
+
+# ---- Datatype properties: transport -----------------------------------------
+
+tp:flightNumber a owl:DatatypeProperty ;
+    rdfs:domain schema:Flight ; rdfs:range xsd:string .
+
+tp:price a owl:DatatypeProperty ;
+    rdfs:label "price (USD)"@en ;
+    rdfs:domain schema:Flight ; rdfs:range xsd:decimal .
+
+tp:flightDate a owl:DatatypeProperty ;
+    rdfs:domain schema:Flight ; rdfs:range xsd:date .
+
+tp:departureTime a owl:DatatypeProperty ;
+    rdfs:domain schema:Flight ; rdfs:range xsd:string .
+
+tp:arrivalTime a owl:DatatypeProperty ;
+    rdfs:domain schema:Flight ; rdfs:range xsd:string .
+
+tp:durationMinutes a owl:DatatypeProperty ;
+    rdfs:domain [ a owl:Class ; owl:unionOf ( schema:Flight tp:GroundRoute ) ] ;
+    rdfs:range xsd:integer .
+
+tp:distanceMiles a owl:DatatypeProperty ;
+    rdfs:comment "Flight distance. The source data gives flights in miles."@en ;
+    rdfs:domain schema:Flight ; rdfs:range xsd:decimal .
+
+tp:distanceKm a owl:DatatypeProperty ;
+    rdfs:comment "Road distance for ground routes; straight-line distance for near links."@en ;
+    rdfs:domain [ a owl:Class ; owl:unionOf ( tp:GroundRoute tp:NearLink ) ] ;
+    rdfs:range xsd:decimal .
+
+tp:cost a owl:DatatypeProperty ;
+    rdfs:label "cost (USD)"@en ;
+    rdfs:comment "Total cost of the ground route. Absent when the source gave no cost."@en ;
+    rdfs:domain tp:GroundRoute ; rdfs:range xsd:decimal .

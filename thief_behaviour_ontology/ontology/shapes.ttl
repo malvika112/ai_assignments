@@ -1,0 +1,36 @@
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix tb: <https://example.org/thief-behaviour/ontology#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+
+tb:OffenderShape a sh:NodeShape ; sh:targetClass tb:Offender ;
+  sh:property [ sh:path tb:anonymisedId ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:string ] ;
+  sh:property [ sh:path tb:hasInterview ; sh:minCount 1 ] ;
+  sh:property [ sh:path tb:ageAtInterview ; sh:maxCount 1 ; sh:minInclusive 5 ; sh:maxInclusive 100 ] .
+
+tb:AccountShape a sh:NodeShape ; sh:targetClass tb:Account ;
+  sh:property [ sh:path tb:belongsToOffender ; sh:minCount 1 ; sh:maxCount 1 ; sh:class tb:Offender ] .
+
+tb:FactShape a sh:NodeShape ; sh:targetClass tb:ExtractedFact ;
+  sh:property [ sh:path tb:evidenceType ; sh:minCount 1 ; sh:maxCount 1 ; sh:in ( "directlyStated" "inferred" ) ] ;
+  sh:property [ sh:path tb:polarity ; sh:minCount 1 ; sh:maxCount 1 ; sh:in ( "affirmed" "negated" ) ] ;
+  sh:property [ sh:path tb:extractionConfidence ; sh:minCount 1 ; sh:minInclusive 0 ; sh:maxInclusive 1 ] ;
+  sh:property [ sh:path rdf:subject ; sh:minCount 1 ; sh:maxCount 1 ] ;
+  sh:property [ sh:path rdf:predicate ; sh:minCount 1 ; sh:maxCount 1 ] ;
+  sh:property [ sh:path rdf:object ; sh:minCount 1 ; sh:maxCount 1 ] ;
+  sh:or ( [ sh:property [ sh:path tb:hasEvidence ; sh:minCount 1 ] ]
+          [ sh:property [ sh:path tb:derivedFromFact ; sh:minCount 1 ] ] ) .
+
+tb:EvidenceShape a sh:NodeShape ; sh:targetClass tb:Evidence ;
+  sh:property [ sh:path tb:derivedFromSegment ; sh:minCount 1 ; sh:maxCount 1 ; sh:class tb:SourceSegment ] ;
+  sh:property [ sh:path tb:matchedText ; sh:minCount 1 ] .
+
+tb:SegmentShape a sh:NodeShape ; sh:targetClass tb:SourceSegment ;
+  sh:property [ sh:path tb:segmentText ; sh:minCount 1 ] ;
+  sh:property [ sh:path tb:caseId ; sh:minCount 1 ] ;
+  sh:property [ sh:path tb:fromInterview ; sh:minCount 1 ; sh:maxCount 1 ] .
+
+tb:SimilarityShape a sh:NodeShape ; sh:targetClass tb:SimilarityAssessment ;
+  sh:property [ sh:path tb:comparedOffender ; sh:minCount 2 ; sh:maxCount 2 ] ;
+  sh:property [ sh:path tb:similarityScore ; sh:minCount 1 ; sh:minInclusive 0 ; sh:maxInclusive 1 ] ;
+  sh:property [ sh:path tb:basisNote ; sh:minCount 1 ] .

@@ -1,0 +1,1221 @@
+# ==========================================================================
+# SYNTHETIC TEST FIXTURE - FABRICATED DATA - NOT ICPSR 6148 - NOT REAL PEOPLE
+# Format assumed by src/data_loader.py: '=== CASE id ===', 'Q:' / 'INT:' lines,
+# and a GOFER-style tag line (e.g. <Motive 2>) placed immediately before the INT answer.
+# The real ICPSR file may differ; see README 'Adapting to the real data'.
+# ==========================================================================
+=== CASE S001 ===
+Q: How old are you?
+INT: 27 years old.
+Q: What is your sex?
+INT: Male.
+Q: What is your marital status?
+INT: Married.
+Q: Do you have any dependent children?
+INT: No kids.
+Q: Are you currently employed?
+INT: Part-time at a warehouse.
+Q: Have you ever been arrested for residential burglary? If so, how many times?
+INT: Never.
+Q: About how old were you when you committed your first residential burglary?
+INT: About 11.
+Q: Have you ever used illegal drugs? Are you using now?
+<Drugs>
+INT: I smoke crack most days.
+Q: Were you alone on that first one?
+<Group 1>
+INT: I was by myself.
+Q: Now the last burglary you were not caught for. How did the decision come about?
+<Motive 2>
+INT: I needed money for the rent.
+Q: What happened after the decision had been reached?
+<M.O.1>
+INT: I did it there and then.
+Q: Why did you choose that particular house?
+<Target 2>
+INT: Walking distance. I knew the place would be empty that afternoon.
+Q: How did you actually go about breaking in?
+<Break>
+INT: I broke a back window.
+Q: What happened after you got inside?
+<Probe>
+INT: Living room first. Electronics, that's what I go for. Easy to sell, everybody wants it.
+Q: Did you think about the chances of getting caught?
+<Caught 2>
+INT: No chance of getting caught, the way I do it.
+Q: How worried were you about getting caught and sentenced?
+<Worried 2>
+INT: Not worried at all.
+Q: What kind of sentence did you expect if you were caught?
+<Sentence 2>
+INT: A slap on the wrist.
+Q: Was that typical of how you usually go about it?
+INT: That's how I usually do it.
+Q: What kind of target do you look for?
+<Target 3>
+INT: I knew the place would be empty that afternoon. Right around the corner from my place.
+Q: What kind of target do you avoid?
+<Target 3>
+INT: A barking dog is a no-go.
+Q: How do you know your chances of being caught?
+<Aware>
+INT: My friends got caught, so I know.
+Q: How do you usually dispose of the goods?
+<Dispose>
+INT: I sold it on the street.
+Q: Do you specialize in stealing particular kinds of goods? Why?
+INT: Mostly I go for cash, it's easy to carry.
+Q: Do you ever commit burglaries with other people?
+<Others>
+INT: I mostly work alone.
+
+=== CASE S002 ===
+Q: How old are you?
+INT: 22 years old.
+Q: What is your sex?
+INT: Male.
+Q: What is your marital status?
+INT: Divorced.
+Q: Do you have any dependent children?
+INT: No kids.
+Q: Are you currently employed?
+INT: Not working right now.
+Q: Have you ever been arrested for residential burglary? If so, how many times?
+INT: 2 times.
+Q: About how old were you when you committed your first residential burglary?
+INT: About 18.
+Q: Have you ever used illegal drugs? Are you using now?
+<Drugs>
+INT: I use dope.
+Q: Tell me about your first burglary. Why did you decide to do it?
+<Motive 1>
+INT: Bills were due and I was broke.
+Q: Now the last burglary you were not caught for. How did the decision come about?
+<Motive 2>
+INT: I needed a fix.
+Q: What happened after the decision had been reached?
+<M.O.1>
+INT: I walked around the neighborhood looking for a house.
+Q: Why did you choose that particular house?
+<Target 2>
+INT: I knocked on the door to see if anybody was home.
+Q: How did you actually go about breaking in?
+<Break>
+INT: The back door was unlocked.
+Q: What happened after you got inside?
+<Probe>
+INT: Living room first. Easy to sell, everybody wants it.
+Q: How worried were you about getting caught and sentenced?
+<Worried 2>
+INT: Not worried at all.
+Q: What kind of sentence did you expect if you were caught?
+<Sentence 2>
+INT: Probably probation, since I'm young.
+Q: Was that typical of how you usually go about it?
+INT: Yes, pretty typical.
+Q: What kind of target do you look for?
+<Target 3>
+INT: The family was out at work.
+Q: What kind of target do you avoid?
+<Target 3>
+INT: A barking dog is a no-go.
+Q: How do you know your chances of being caught?
+<Aware>
+INT: My friends got caught, so I know.
+Q: How do you usually dispose of the goods?
+<Dispose>
+INT: I traded it for dope. I sold it on the street.
+Q: Do you ever commit burglaries with other people?
+<Others>
+INT: I mostly work alone.
+
+=== CASE S003 ===
+Q: How old are you?
+INT: 20 years old.
+Q: What is your sex?
+INT: Female.
+Q: What is your marital status?
+INT: Separated.
+Q: Do you have any dependent children?
+INT: 1 kids.
+Q: Are you currently employed?
+INT: No, not at the moment.
+Q: Have you ever been arrested for residential burglary? If so, how many times?
+INT: Never.
+Q: About how old were you when you committed your first residential burglary?
+INT: About 17.
+Q: Have you ever used illegal drugs? Are you using now?
+<Drugs>
+INT: I don't use drugs, but I drink a few beers. My friend uses crack, but I stay away from that.
+Q: Tell me about your first burglary. Why did you decide to do it?
+<Motive 1>
+INT: Bills were due and I was broke.
+Q: Were you alone on that first one?
+<Group 1>
+INT: I mostly work alone.
+Q: Now the last burglary you were not caught for. How did the decision come about?
+<Motive 2>
+INT: I needed money for the rent.
+Q: What happened after the decision had been reached?
+<M.O.1>
+INT: I had it all figured out beforehand.
+Q: Why did you choose that particular house?
+<Target 2>
+INT: I kept an eye on the place.
+Q: How did you actually go about breaking in?
+<Break>
+INT: I pried the door open with a screwdriver.
+Q: What happened after you got inside?
+<Probe>
+INT: Bedroom first. Nobody has time to lose in there. I came out with about two hundred in cash.
+Q: Did you think about the chances of getting caught?
+<Caught 2>
+INT: Maybe, who knows.
+Q: How worried were you about getting caught and sentenced?
+<Worried 2>
+INT: I was worried the whole time.
+Q: What kind of sentence did you expect if you were caught?
+<Sentence 2>
+INT: They'd lock me up for a while.
+Q: Was that typical of how you usually go about it?
+INT: That's how I usually do it.
+Q: What kind of target do you look for?
+<Target 3>
+INT: Tall hedges hid the porch from the street.
+Q: What kind of target do you avoid?
+<Target 3>
+INT: Neighbors watching is a problem. There was no dog there.
+Q: How do you know your chances of being caught?
+<Aware>
+INT: My friends got caught, so I know. I know from when I got arrested before.
+Q: How do you usually dispose of the goods?
+<Dispose>
+INT: Sometimes I pawn it.
+Q: Do you specialize in stealing particular kinds of goods? Why?
+INT: Mostly I go for cash, it sells fast.
+Q: Do you ever commit burglaries with other people?
+<Others>
+INT: I never work with others.
+
+=== CASE S004 ===
+Q: How old are you?
+INT: I'm 36.
+Q: What is your sex?
+INT: Male.
+Q: What is your marital status?
+INT: Divorced.
+Q: Do you have any dependent children?
+INT: No kids.
+Q: Are you currently employed?
+INT: Yeah, I do odd jobs.
+Q: Have you ever been arrested for residential burglary? If so, how many times?
+INT: 5 times.
+Q: About how old were you when you committed your first residential burglary?
+INT: About 21.
+Q: Have you ever used illegal drugs? Are you using now?
+<Drugs>
+INT: I use dope.
+Q: Now the last burglary you were not caught for. How did the decision come about?
+<Motive 2>
+INT: The money was going to the dealer anyway.
+Q: What happened after the decision had been reached?
+<M.O.1>
+INT: I did it there and then.
+Q: Why did you choose that particular house?
+<Target 2>
+INT: I rang the bell first. Right around the corner from my place.
+Q: What happened after you got inside?
+<Probe>
+INT: I went straight to the master bedroom. Living room first. I came out with about two hundred in cash. I looked for pills in the bathroom. Easy to sell, everybody wants it.
+Q: Did you think about the chances of getting caught?
+<Caught 2>
+INT: I wasn't going to get caught.
+Q: How worried were you about getting caught and sentenced?
+<Worried 2>
+INT: I wasn't worried. I don't want to go back to jail.
+Q: Was that typical of how you usually go about it?
+INT: Not really, normally I plan it more.
+Q: What kind of target do you look for?
+<Target 3>
+INT: Tall hedges hid the porch from the street. Nobody was home, I could tell.
+Q: What kind of target do you avoid?
+<Target 3>
+INT: If the lights are on or somebody's home, I skip it. There was no dog there.
+Q: How do you know your chances of being caught?
+<Aware>
+INT: I heard about people getting picked up. I know from when I got arrested before.
+Q: How do you usually dispose of the goods?
+<Dispose>
+INT: I traded it for dope.
+Q: Do you specialize in stealing particular kinds of goods? Why?
+INT: Mostly I go for guns, it sells fast.
+Q: Do you ever commit burglaries with other people?
+<Others>
+INT: I was with my cousin.
+
+=== CASE S005 ===
+Q: How old are you?
+INT: 44 years old.
+Q: What is your sex?
+INT: Female.
+Q: What is your marital status?
+INT: Married.
+Q: Do you have any dependent children?
+INT: 1 kids.
+Q: Are you currently employed?
+INT: Part-time at a warehouse.
+Q: Have you ever been arrested for residential burglary? If so, how many times?
+INT: 3 times.
+Q: About how old were you when you committed your first residential burglary?
+INT: About 21.
+Q: Do you ever commit burglaries before or after drinking?
+<Drink>
+INT: I drink a few beers a day.
+Q: Now the last burglary you were not caught for. How did the decision come about?
+<Motive 2>
+INT: It was for my habit.
+INT: It was just sitting there waiting for me.
+Q: What happened after the decision had been reached?
+<M.O.1>
+INT: We rode around until something looked right.
+Q: Why did you choose that particular house?
+<Target 2>
+INT: I knocked on the door to see if anybody was home.
+INT: The kind of area where people have a lot.
+Q: How did you actually go about breaking in?
+<Break>
+INT: Went in through the front door like I lived there.
+Q: What happened after you got inside?
+<Probe>
+INT: Bedroom first.
+INT: I stayed way too long, about 40 minutes.
+INT: I took a pistol.
+INT: It sells fast.
+Q: Can you describe the last time you took an unnecessary risk?
+<Stupid>
+INT: I took my time and made myself a sandwich.
+Q: Did you think about the chances of getting caught?
+<Caught 2>
+INT: I figured I could get caught.
+Q: How worried were you about getting caught and sentenced?
+<Worried 2>
+INT: I wasn't worried.
+Q: What kind of sentence did you expect if you were caught?
+<Sentence 2>
+INT: Probably probation, since I'm young.
+Q: Was that typical of how you usually go about it?
+INT: Not really, normally I plan it more.
+Q: What kind of target do you look for?
+<Target 3>
+INT: Well-off people, so good stuff inside.
+INT: Walking distance.
+Q: What kind of target do you avoid?
+<Target 3>
+INT: Run-down places aren't worth it.
+INT: Too many people walking by.
+Q: How do you know your chances of being caught?
+<Aware>
+INT: You see it on the news.
+Q: How do you usually dispose of the goods?
+<Dispose>
+INT: I gave some to my girlfriend.
+INT: A fence takes most of it and pays me about 40 percent.
+Q: Do you specialize in stealing particular kinds of goods? Why?
+INT: Mostly I go for jewelry, it's easy to carry.
+Q: Do you ever commit burglaries with other people?
+<Others>
+INT: I mostly work alone.
+
+=== CASE S006 ===
+Q: How old are you?
+INT: I'm 35.
+Q: What is your sex?
+INT: Male.
+Q: What is your marital status?
+INT: Divorced.
+Q: Do you have any dependent children?
+INT: 3 kids.
+Q: Are you currently employed?
+INT: Part-time at a warehouse.
+Q: Have you ever been arrested for residential burglary? If so, how many times?
+INT: 3 times.
+Q: About how old were you when you committed your first residential burglary?
+INT: About 13.
+Q: Have you ever used illegal drugs? Are you using now?
+<Drugs>
+INT: I use dope.
+Q: Tell me about your first burglary. Why did you decide to do it?
+<Motive 1>
+INT: I needed cash, plain and simple.
+Q: Were you alone on that first one?
+<Group 1>
+INT: I was by myself.
+Q: Now the last burglary you were not caught for. How did the decision come about?
+<Motive 2>
+INT: I needed a fix.
+Q: What happened after the decision had been reached?
+<M.O.1>
+INT: It was on the spot, I didn't plan it.
+Q: Why did you choose that particular house?
+<Target 2>
+INT: Walking distance.
+Q: How did you actually go about breaking in?
+<Break>
+INT: Went in through the front door like I lived there.
+Q: What happened after you got inside?
+<Probe>
+INT: I came out with about two hundred in cash. I walked out with some pills.
+Q: Can you describe the last time you took an unnecessary risk?
+<Stupid>
+INT: I took my time and made myself a sandwich.
+Q: Did you think about the chances of getting caught?
+<Caught 2>
+INT: No chance of getting caught, the way I do it.
+Q: How worried were you about getting caught and sentenced?
+<Worried 2>
+INT: Not worried at all.
+Q: Was that typical of how you usually go about it?
+INT: That's how I usually do it.
+Q: What kind of target do you look for?
+<Target 3>
+INT: Right around the corner from my place.
+Q: What kind of target do you avoid?
+<Target 3>
+INT: I stay away from houses with a dog. Too many cops on that street.
+Q: How do you know your chances of being caught?
+<Aware>
+INT: My friends got caught, so I know.
+Q: How do you usually dispose of the goods?
+<Dispose>
+INT: I traded it for dope.
+Q: Do you specialize in stealing particular kinds of goods? Why?
+INT: Mostly I go for jewelry, it's worth the most.
+Q: Do you ever commit burglaries with other people?
+<Others>
+INT: I mostly work alone.
+
+=== CASE S007 ===
+Q: How old are you?
+INT: I'm 20.
+Q: What is your sex?
+INT: Male.
+Q: What is your marital status?
+INT: Divorced.
+Q: Do you have any dependent children?
+INT: 2 kids.
+Q: Are you currently employed?
+INT: I got laid off.
+Q: Have you ever been arrested for residential burglary? If so, how many times?
+INT: 3 times.
+Q: About how old were you when you committed your first residential burglary?
+INT: About 15.
+Q: Have you ever used illegal drugs? Are you using now?
+<Drugs>
+INT: I don't use drugs.
+Q: Do you ever commit burglaries before or after drinking?
+<Drink>
+INT: I drink a few beers a day.
+Q: Tell me about your first burglary. Why did you decide to do it?
+<Motive 1>
+INT: It just came up.
+Q: Were you alone on that first one?
+<Group 1>
+INT: I mostly work alone.
+Q: Now the last burglary you were not caught for. How did the decision come about?
+<Motive 2>
+INT: I needed cash, plain and simple.
+Q: What happened after the decision had been reached?
+<M.O.1>
+INT: I had it all figured out beforehand.
+Q: Why did you choose that particular house?
+<Target 2>
+INT: I watched the house for a couple of days. I knew the place would be empty that afternoon.
+Q: How did you actually go about breaking in?
+<Break>
+INT: I smashed the window by the porch.
+Q: What happened after you got inside?
+<Probe>
+INT: I went straight to the master bedroom. I look for cash first. I'm after jewelry and watches.
+Q: Did you think about the chances of getting caught?
+<Caught 2>
+INT: I was certain I would get caught.
+Q: How worried were you about getting caught and sentenced?
+<Worried 2>
+INT: I get nervous about getting caught.
+Q: What kind of sentence did you expect if you were caught?
+<Sentence 2>
+INT: Probably jail time.
+Q: Was that typical of how you usually go about it?
+INT: Not really, normally I plan it more.
+Q: What kind of target do you look for?
+<Target 3>
+INT: I knew the place would be empty that afternoon.
+Q: What kind of target do you avoid?
+<Target 3>
+INT: I stay away from houses with a dog. Neighbors watching is a problem. Security system signs, I skip those.
+Q: How do you know your chances of being caught?
+<Aware>
+INT: My friends got caught, so I know.
+Q: How do you usually dispose of the goods?
+<Dispose>
+INT: I sell to a fence.
+Q: Do you ever commit burglaries with other people?
+<Others>
+INT: I was with my cousin.
+
+=== CASE S008 ===
+Q: How old are you?
+INT: 40 years old.
+Q: What is your sex?
+INT: Male.
+Q: What is your marital status?
+INT: Single.
+Q: Do you have any dependent children?
+INT: 2 kids.
+Q: Are you currently employed?
+INT: I got laid off.
+Q: Have you ever been arrested for residential burglary? If so, how many times?
+INT: 2 times.
+Q: About how old were you when you committed your first residential burglary?
+INT: About 15.
+Q: Have you ever used illegal drugs? Are you using now?
+<Drugs>
+INT: I use weed now and then.
+Q: Were you alone on that first one?
+<Group 1>
+INT: I go with my brother sometimes.
+Q: What happened after the decision had been reached?
+<M.O.1>
+INT: We rode around until something looked right.
+Q: Why did you choose that particular house?
+<Target 2>
+INT: I knocked on the door to see if anybody was home.
+Q: How did you actually go about breaking in?
+<Break>
+INT: Went in through the front door like I lived there. My cousin broke a window once, but I never do that.
+Q: What happened after you got inside?
+<Probe>
+INT: I started in the living room. I look for cash first. It's worth the most.
+Q: Did you think about the chances of getting caught?
+<Caught 2>
+INT: I wasn't going to get caught.
+Q: Was that typical of how you usually go about it?
+INT: Yes, pretty typical.
+Q: What kind of target do you look for?
+<Target 3>
+INT: Walking distance.
+Q: How do you usually dispose of the goods?
+<Dispose>
+INT: I sell to people in the bars.
+
+=== CASE S009 ===
+Q: How old are you?
+INT: I'm 43.
+Q: What is your sex?
+INT: Female.
+Q: What is your marital status?
+INT: Single.
+Q: Do you have any dependent children?
+INT: No kids.
+Q: Are you currently employed?
+INT: Yes, full-time.
+Q: Have you ever been arrested for residential burglary? If so, how many times?
+INT: Never.
+Q: About how old were you when you committed your first residential burglary?
+INT: About 18.
+Q: Have you ever used illegal drugs? Are you using now?
+<Drugs>
+INT: I smoke crack most days.
+Q: Tell me about your first burglary. Why did you decide to do it?
+<Motive 1>
+INT: I needed money for the rent.
+Q: Were you alone on that first one?
+<Group 1>
+INT: I go with my brother sometimes.
+Q: Now the last burglary you were not caught for. How did the decision come about?
+<Motive 2>
+INT: I was high and wanted more dope.
+Q: Why did you choose that particular house?
+<Target 2>
+INT: I knocked on the door to see if anybody was home. Nobody was home, I could tell.
+Q: How did you actually go about breaking in?
+<Break>
+INT: I just walked right in, it wasn't locked.
+Q: What happened after you got inside?
+<Probe>
+INT: I do it quickly. I look for cash first. It sells fast.
+Q: Did you think about the chances of getting caught?
+<Caught 2>
+INT: I knew they would catch me.
+Q: How worried were you about getting caught and sentenced?
+<Worried 2>
+INT: I wasn't worried.
+Q: What kind of sentence did you expect if you were caught?
+<Sentence 2>
+INT: A slap on the wrist.
+Q: What kind of target do you look for?
+<Target 3>
+INT: I knew the place would be empty that afternoon.
+Q: What kind of target do you avoid?
+<Target 3>
+INT: I skip places that have an alarm. Too many cops on that street.
+Q: How do you know your chances of being caught?
+<Aware>
+INT: My friends got caught, so I know.
+Q: How do you usually dispose of the goods?
+<Dispose>
+INT: I sell to people in the bars.
+Q: Do you ever commit burglaries with other people?
+<Others>
+INT: I go with my brother sometimes.
+
+=== CASE S010 ===
+Q: How old are you?
+INT: 38 years old.
+Q: What is your sex?
+INT: Male.
+Q: What is your marital status?
+INT: Separated.
+Q: Do you have any dependent children?
+INT: 1 kids.
+Q: Are you currently employed?
+INT: Yes, full-time.
+Q: Have you ever been arrested for residential burglary? If so, how many times?
+INT: 1 times.
+Q: About how old were you when you committed your first residential burglary?
+INT: About 21.
+Q: Have you ever used illegal drugs? Are you using now?
+<Drugs>
+INT: I don't use drugs.
+Q: Do you ever commit burglaries before or after drinking?
+<Drink>
+INT: I drink a few beers a day.
+Q: Tell me about your first burglary. Why did you decide to do it?
+<Motive 1>
+INT: I needed money for the rent.
+Q: Were you alone on that first one?
+<Group 1>
+INT: I was by myself.
+Q: Now the last burglary you were not caught for. How did the decision come about?
+<Motive 2>
+INT: I needed money for the rent.
+Q: Why did you choose that particular house?
+<Target 2>
+INT: I sat across the street in my car for an hour. A guy told me about the house. The family was out at work.
+Q: How did you actually go about breaking in?
+<Break>
+INT: I broke a back window.
+Q: What happened after you got inside?
+<Probe>
+INT: I didn't stay long. Electronics, that's what I go for. I took a pistol. Small stuff is easy to carry.
+Q: Did you think about the chances of getting caught?
+<Caught 2>
+INT: Maybe, who knows.
+Q: How worried were you about getting caught and sentenced?
+<Worried 2>
+INT: I was worried the whole time.
+Q: What kind of target do you look for?
+<Target 3>
+INT: Tall hedges hid the porch from the street.
+Q: What kind of target do you avoid?
+<Target 3>
+INT: A barking dog is a no-go. Deadbolts and storm windows, forget it. A car in the driveway means someone's there.
+Q: How do you know your chances of being caught?
+<Aware>
+INT: I know from when I got arrested before.
+Q: How do you usually dispose of the goods?
+<Dispose>
+INT: I take it to the pawnshop.
+Q: Do you specialize in stealing particular kinds of goods? Why?
+INT: Mostly I go for electronics, it's worth the most.
+Q: Do you ever commit burglaries with other people?
+<Others>
+INT: I never work with others.
+
+=== CASE S011 ===
+Q: How old are you?
+INT: 44 years old.
+Q: What is your sex?
+INT: Male.
+Q: What is your marital status?
+INT: Divorced.
+Q: Do you have any dependent children?
+INT: 3 kids.
+Q: Are you currently employed?
+INT: Part-time at a warehouse.
+Q: Have you ever been arrested for residential burglary? If so, how many times?
+INT: 1 times.
+Q: About how old were you when you committed your first residential burglary?
+INT: About 20.
+Q: Do you ever commit burglaries before or after drinking?
+<Drink>
+INT: I drink a few beers a day.
+Q: Tell me about your first burglary. Why did you decide to do it?
+<Motive 1>
+INT: It just came up.
+Q: What happened after the decision had been reached?
+<M.O.1>
+INT: We rode around until something looked right.
+Q: Why did you choose that particular house?
+<Target 2>
+INT: Walking distance. Well-off people, so good stuff inside.
+Q: How did you actually go about breaking in?
+<Break>
+INT: I forced the door.
+Q: What happened after you got inside?
+<Probe>
+INT: Bedroom first. I look for cash first. Worth a lot for how small it is.
+Q: Did you think about the chances of getting caught?
+<Caught 2>
+INT: No chance of getting caught, the way I do it.
+Q: How worried were you about getting caught and sentenced?
+<Worried 2>
+INT: I get nervous about getting caught. I'm afraid of going to prison.
+Q: What kind of sentence did you expect if you were caught?
+<Sentence 2>
+INT: Probably probation, since I'm young.
+Q: Was that typical of how you usually go about it?
+INT: Not really, normally I plan it more.
+Q: What kind of target do you look for?
+<Target 3>
+INT: It was a nice neighborhood with expensive cars.
+Q: How do you know your chances of being caught?
+<Aware>
+INT: I heard about people getting picked up.
+Q: How do you usually dispose of the goods?
+<Dispose>
+INT: I sold it on the street.
+Q: Do you ever commit burglaries with other people?
+<Others>
+INT: Me and a friend did it.
+
+=== CASE S012 ===
+Q: How old are you?
+INT: I'm 35.
+Q: What is your sex?
+INT: Female.
+Q: What is your marital status?
+INT: Married.
+Q: Do you have any dependent children?
+INT: 2 kids.
+Q: Are you currently employed?
+INT: No, not at the moment.
+Q: Have you ever been arrested for residential burglary? If so, how many times?
+INT: 5 times.
+Q: About how old were you when you committed your first residential burglary?
+INT: About 14.
+Q: Have you ever used illegal drugs? Are you using now?
+<Drugs>
+INT: I use weed now and then.
+Q: Tell me about your first burglary. Why did you decide to do it?
+<Motive 1>
+INT: I needed a fix. I needed money for the rent.
+Q: Were you alone on that first one?
+<Group 1>
+INT: I was by myself.
+Q: Now the last burglary you were not caught for. How did the decision come about?
+<Motive 2>
+INT: I needed money for the rent.
+Q: What happened after the decision had been reached?
+<M.O.1>
+INT: I walked around the neighborhood looking for a house.
+Q: Why did you choose that particular house?
+<Target 2>
+INT: I rang the bell first.
+Q: How did you actually go about breaking in?
+<Break>
+INT: The back door was unlocked.
+Q: What happened after you got inside?
+<Probe>
+INT: I started in the living room. I walked out with some pills. Electronics, that's what I go for.
+Q: Did you think about the chances of getting caught?
+<Caught 2>
+INT: I didn't really think about it.
+Q: How worried were you about getting caught and sentenced?
+<Worried 2>
+INT: I wasn't worried. I don't want to go back to jail.
+Q: What kind of sentence did you expect if you were caught?
+<Sentence 2>
+INT: A slap on the wrist.
+Q: Was that typical of how you usually go about it?
+INT: That's how I usually do it.
+Q: What kind of target do you look for?
+<Target 3>
+INT: Nobody was home, I could tell.
+Q: What kind of target do you avoid?
+<Target 3>
+INT: A barking dog is a no-go.
+Q: How do you know your chances of being caught?
+<Aware>
+INT: I heard about people getting picked up. You see it on the news.
+Q: How do you usually dispose of the goods?
+<Dispose>
+INT: I traded it for dope.
+
+=== CASE S013 ===
+Q: How old are you?
+INT: I'm 17.
+Q: What is your sex?
+INT: Female.
+Q: What is your marital status?
+INT: Separated.
+Q: Do you have any dependent children?
+INT: No kids.
+Q: Are you currently employed?
+INT: No, not at the moment.
+Q: Have you ever been arrested for residential burglary? If so, how many times?
+INT: Never.
+Q: About how old were you when you committed your first residential burglary?
+INT: About 16.
+Q: Tell me about your first burglary. Why did you decide to do it?
+<Motive 1>
+INT: It was just sitting there waiting for me.
+Q: Were you alone on that first one?
+<Group 1>
+INT: I mostly work alone.
+Q: What happened after the decision had been reached?
+<M.O.1>
+INT: I planned it a few days ahead.
+Q: Why did you choose that particular house?
+<Target 2>
+INT: I rang the bell first. The kind of area where people have a lot.
+Q: How did you actually go about breaking in?
+<Break>
+INT: I pried the door open with a screwdriver.
+Q: What happened after you got inside?
+<Probe>
+INT: Bedroom first.
+Q: How worried were you about getting caught and sentenced?
+<Worried 2>
+INT: I get nervous about getting caught. I don't want to go back to jail.
+Q: What kind of sentence did you expect if you were caught?
+<Sentence 2>
+INT: A slap on the wrist.
+Q: Was that typical of how you usually go about it?
+INT: That's how I usually do it.
+Q: What kind of target do you look for?
+<Target 3>
+INT: Right around the corner from my place.
+Q: What kind of target do you avoid?
+<Target 3>
+INT: Run-down places aren't worth it. If the lights are on or somebody's home, I skip it.
+Q: How do you know your chances of being caught?
+<Aware>
+INT: I heard about people getting picked up.
+Q: How do you usually dispose of the goods?
+<Dispose>
+INT: I sell to people in the bars. My cousin sells to a fence.
+Q: Do you ever commit burglaries with other people?
+<Others>
+INT: Me and a friend did it.
+
+=== CASE S014 ===
+Q: How old are you?
+INT: I'm 36.
+Q: What is your sex?
+INT: Female.
+Q: What is your marital status?
+INT: Divorced.
+Q: Do you have any dependent children?
+INT: 3 kids.
+Q: Are you currently employed?
+INT: I got laid off.
+Q: Have you ever been arrested for residential burglary? If so, how many times?
+INT: Never.
+Q: About how old were you when you committed your first residential burglary?
+INT: About 21.
+Q: Have you ever used illegal drugs? Are you using now?
+INT: I don't use drugs, but I drink a few beers.
+Q: Tell me about your first burglary. Why did you decide to do it?
+INT: I couldn't cover what I owed and that was that.
+Q: Now the last burglary you were not caught for. How did the decision come about?
+INT: I was high and wanted more dope.
+Q: What happened after the decision had been reached?
+INT: I drove around looking for a place.
+Q: Why did you choose that particular house?
+INT: They were on vacation.
+Q: How did you actually go about breaking in?
+INT: I kicked in the back door.
+Q: What happened after you got inside?
+INT: I started in the living room. Money, that's what I go for. Easy to sell, everybody wants it.
+Q: Can you describe the last time you took an unnecessary risk?
+INT: I hung around and watched TV for a while.
+Q: How worried were you about getting caught and sentenced?
+INT: Not worried at all.
+Q: What kind of sentence did you expect if you were caught?
+INT: Probably probation, since I'm young.
+Q: Was that typical of how you usually go about it?
+INT: That's how I usually do it.
+Q: What kind of target do you look for?
+INT: I knew the place would be empty that afternoon.
+Q: How do you know your chances of being caught?
+INT: My friends got caught, so I know.
+Q: How do you usually dispose of the goods?
+INT: I traded it for dope. I sold it on the street.
+Q: Do you specialize in stealing particular kinds of goods? Why?
+INT: Mostly I go for cash, it's easy to carry.
+
+=== CASE S015 ===
+Q: How old are you?
+INT: I'm 35.
+Q: What is your sex?
+INT: Male.
+Q: What is your marital status?
+INT: Divorced.
+Q: Do you have any dependent children?
+INT: 1 kids.
+Q: Are you currently employed?
+INT: Part-time at a warehouse.
+Q: Have you ever been arrested for residential burglary? If so, how many times?
+INT: Never.
+Q: About how old were you when you committed your first residential burglary?
+INT: About 18.
+Q: Do you ever commit burglaries before or after drinking?
+<Drink>
+INT: I drink a few beers a day.
+Q: Tell me about your first burglary. Why did you decide to do it?
+<Motive 1>
+INT: I needed money for the rent. The money was going to the dealer anyway.
+Q: Now the last burglary you were not caught for. How did the decision come about?
+<Motive 2>
+INT: I saw a chance and took it.
+Q: Why did you choose that particular house?
+<Target 2>
+INT: Tall hedges hid the porch from the street. I knew the place would be empty that afternoon.
+Q: How did you actually go about breaking in?
+<Break>
+INT: I put a rock through the glass.
+Q: What happened after you got inside?
+<Probe>
+INT: I started in the living room. Electronics, that's what I go for. It's worth the most.
+Q: Did you think about the chances of getting caught?
+<Caught 2>
+INT: Maybe, who knows.
+Q: How worried were you about getting caught and sentenced?
+<Worried 2>
+INT: I was worried the whole time. I'm not afraid of going to prison.
+Q: What kind of sentence did you expect if you were caught?
+<Sentence 2>
+INT: They'd lock me up for a while.
+Q: What kind of target do you avoid?
+<Target 3>
+INT: Heavy locks mean I move on. A barking dog is a no-go.
+Q: How do you know your chances of being caught?
+<Aware>
+INT: You see it on the news.
+Q: How do you usually dispose of the goods?
+<Dispose>
+INT: A fence takes most of it and pays me about 30 percent.
+Q: Do you ever commit burglaries with other people?
+<Others>
+INT: I was by myself.
+
+=== CASE S016 ===
+Q: How old are you?
+INT: 34 years old.
+Q: What is your sex?
+INT: Male.
+Q: What is your marital status?
+INT: Separated.
+Q: Do you have any dependent children?
+INT: 3 kids.
+Q: Are you currently employed?
+INT: Part-time at a warehouse.
+Q: Have you ever been arrested for residential burglary? If so, how many times?
+INT: 1 times.
+Q: About how old were you when you committed your first residential burglary?
+INT: About 13.
+Q: Have you ever used illegal drugs? Are you using now?
+<Drugs>
+INT: I don't use drugs.
+Q: Do you ever commit burglaries before or after drinking?
+<Drink>
+INT: I drink a few beers a day.
+Q: Tell me about your first burglary. Why did you decide to do it?
+<Motive 1>
+INT: I was bored and wanted some excitement. I needed cash, plain and simple.
+Q: Were you alone on that first one?
+<Group 1>
+INT: I was by myself.
+Q: What happened after the decision had been reached?
+<M.O.1>
+INT: I planned it a few days ahead.
+Q: Why did you choose that particular house?
+<Target 2>
+INT: I sat across the street in my car for an hour. I knew the place would be empty that afternoon.
+Q: How did you actually go about breaking in?
+<Break>
+INT: I kicked in the back door.
+Q: What happened after you got inside?
+<Probe>
+INT: I started in the living room.
+Q: Did you think about the chances of getting caught?
+<Caught 2>
+INT: I was certain I would get caught.
+Q: How worried were you about getting caught and sentenced?
+<Worried 2>
+INT: I get nervous about getting caught.
+Q: What kind of sentence did you expect if you were caught?
+<Sentence 2>
+INT: They'd lock me up for a while.
+Q: Was that typical of how you usually go about it?
+INT: Yes, pretty typical.
+Q: What kind of target do you look for?
+<Target 3>
+INT: The kind of area where people have a lot.
+Q: How do you know your chances of being caught?
+<Aware>
+INT: I know from when I got arrested before.
+Q: How do you usually dispose of the goods?
+<Dispose>
+INT: I take it to the pawnshop. I sell to people in the bars.
+Q: Do you specialize in stealing particular kinds of goods? Why?
+INT: Mostly I go for guns, it sells fast.
+
+=== CASE S017 ===
+Q: How old are you?
+INT: I'm 19.
+Q: What is your sex?
+INT: Female.
+Q: What is your marital status?
+INT: Divorced.
+Q: Do you have any dependent children?
+INT: 2 kids.
+Q: Are you currently employed?
+INT: Part-time at a warehouse.
+Q: Have you ever been arrested for residential burglary? If so, how many times?
+INT: 1 times.
+Q: About how old were you when you committed your first residential burglary?
+INT: About 12.
+Q: Have you ever used illegal drugs? Are you using now?
+<Drugs>
+INT: I don't use drugs, but I drink a few beers.
+Q: Tell me about your first burglary. Why did you decide to do it?
+<Motive 1>
+INT: Bills were due and I was broke.
+Q: Were you alone on that first one?
+<Group 1>
+INT: I was by myself.
+Q: Now the last burglary you were not caught for. How did the decision come about?
+<Motive 2>
+INT: I needed money for the rent.
+Q: What happened after the decision had been reached?
+<M.O.1>
+INT: I set it up the week before.
+Q: Why did you choose that particular house?
+<Target 2>
+INT: I knocked on the door to see if anybody was home. You couldn't see the porch from the road.
+Q: How did you actually go about breaking in?
+<Break>
+INT: I just walked right in, it wasn't locked.
+Q: What happened after you got inside?
+<Probe>
+INT: I went straight to the master bedroom. I took a TV and a stereo.
+Q: Did you think about the chances of getting caught?
+<Caught 2>
+INT: Sooner or later I was bound to get caught.
+Q: How worried were you about getting caught and sentenced?
+<Worried 2>
+INT: I get nervous about getting caught.
+Q: What kind of sentence did you expect if you were caught?
+<Sentence 2>
+INT: Probably jail time.
+Q: Was that typical of how you usually go about it?
+INT: That's how I usually do it.
+Q: What kind of target do you look for?
+<Target 3>
+INT: Tall hedges hid the porch from the street.
+Q: What kind of target do you avoid?
+<Target 3>
+INT: Deadbolts and storm windows, forget it. Security system signs, I skip those. There was no dog there.
+Q: How do you know your chances of being caught?
+<Aware>
+INT: My friends got caught, so I know. I know from when I got arrested before.
+Q: How do you usually dispose of the goods?
+<Dispose>
+INT: I sell to people in the bars.
+
+=== CASE S018 ===
+Q: How old are you?
+INT: I'm 37.
+Q: What is your sex?
+INT: Male.
+Q: What is your marital status?
+INT: Divorced.
+Q: Do you have any dependent children?
+INT: 3 kids.
+Q: Are you currently employed?
+INT: Part-time at a warehouse.
+Q: Have you ever been arrested for residential burglary? If so, how many times?
+INT: 2 times.
+Q: About how old were you when you committed your first residential burglary?
+INT: About 12.
+Q: Have you ever used illegal drugs? Are you using now?
+<Drugs>
+INT: I smoke crack most days.
+Q: Tell me about your first burglary. Why did you decide to do it?
+<Motive 1>
+INT: Everybody around me was doing it. I saw a chance and took it.
+Q: Were you alone on that first one?
+<Group 1>
+INT: I go with my brother sometimes.
+Q: Now the last burglary you were not caught for. How did the decision come about?
+<Motive 2>
+INT: Just for fun, really.
+Q: What happened after the decision had been reached?
+<M.O.1>
+INT: I walked around the neighborhood looking for a house.
+Q: Why did you choose that particular house?
+<Target 2>
+INT: Walking distance. A privacy fence blocked it from the street.
+Q: How did you actually go about breaking in?
+<Break>
+INT: The back door was unlocked.
+Q: What happened after you got inside?
+<Probe>
+INT: Bedroom first.
+Q: Did you think about the chances of getting caught?
+<Caught 2>
+INT: I wasn't going to get caught.
+Q: How worried were you about getting caught and sentenced?
+<Worried 2>
+INT: I get nervous about getting caught.
+Q: What kind of sentence did you expect if you were caught?
+<Sentence 2>
+INT: A slap on the wrist.
+Q: Was that typical of how you usually go about it?
+INT: That's how I usually do it.
+Q: What kind of target do you look for?
+<Target 3>
+INT: Well-off people, so good stuff inside. Right around the corner from my place.
+Q: What kind of target do you avoid?
+<Target 3>
+INT: Neighbors watching is a problem.
+Q: How do you know your chances of being caught?
+<Aware>
+INT: I heard about people getting picked up.
+Q: How do you usually dispose of the goods?
+<Dispose>
+INT: I traded it for dope.
+Q: Do you specialize in stealing particular kinds of goods? Why?
+INT: Mostly I go for guns, it's easy to carry.
+Q: Do you ever commit burglaries with other people?
+<Others>
+INT: I go with my brother sometimes.
+
+=== CASE S019 ===
+Q: How old are you?
+INT: 32 years old.
+Q: What is your sex?
+INT: Male.
+Q: What is your marital status?
+INT: Single.
+Q: Do you have any dependent children?
+INT: 1 kids.
+Q: Are you currently employed?
+INT: Part-time at a warehouse.
+Q: Have you ever been arrested for residential burglary? If so, how many times?
+INT: Never.
+Q: About how old were you when you committed your first residential burglary?
+INT: About 19.
+Q: Have you ever used illegal drugs? Are you using now?
+<Drugs>
+INT: I don't use drugs, but I drink a few beers.
+Q: Tell me about your first burglary. Why did you decide to do it?
+<Motive 1>
+INT: I saw a chance and took it.
+Q: Now the last burglary you were not caught for. How did the decision come about?
+<Motive 2>
+INT: It just came up.
+Q: What happened after the decision had been reached?
+<M.O.1>
+INT: I walked around the neighborhood looking for a house.
+Q: Why did you choose that particular house?
+<Target 2>
+INT: I knocked on the door to see if anybody was home. It was close to where I live.
+Q: How did you actually go about breaking in?
+<Break>
+INT: The back door was unlocked.
+Q: What happened after you got inside?
+<Probe>
+INT: I headed for the bedroom. I'm looking for guns when I can find them.
+Q: Did you think about the chances of getting caught?
+<Caught 2>
+INT: I figured I could get caught.
+Q: What kind of sentence did you expect if you were caught?
+<Sentence 2>
+INT: Probably probation, since I'm young.
+Q: Was that typical of how you usually go about it?
+INT: That's how I usually do it.
+Q: What kind of target do you look for?
+<Target 3>
+INT: Right around the corner from my place.
+Q: What kind of target do you avoid?
+<Target 3>
+INT: Boarded up houses have nothing in them. There was no dog there.
+Q: How do you usually dispose of the goods?
+<Dispose>
+INT: I gave some to my girlfriend.
+Q: Do you ever commit burglaries with other people?
+<Others>
+INT: I go with my brother sometimes.
+
+=== CASE S020 ===
+Q: How old are you?
+INT: 24 years old.
+Q: What is your sex?
+INT: Male.
+Q: What is your marital status?
+INT: Married.
+Q: Do you have any dependent children?
+INT: 2 kids.
+Q: Are you currently employed?
+INT: Yes, full-time.
+Q: Have you ever been arrested for residential burglary? If so, how many times?
+INT: 5 times.
+Q: About how old were you when you committed your first residential burglary?
+INT: About 13.
+Q: Have you ever used illegal drugs? Are you using now?
+<Drugs>
+INT: I don't use drugs.
+Q: Were you alone on that first one?
+<Group 1>
+INT: I was by myself.
+Q: What happened after the decision had been reached?
+<M.O.1>
+INT: I did it there and then.
+Q: Why did you choose that particular house?
+<Target 2>
+INT: An old friend of mine mentioned the place. The family was out at work.
+Q: How did you actually go about breaking in?
+<Break>
+INT: Went in through the front door like I lived there.
+Q: What happened after you got inside?
+<Probe>
+INT: I went straight to the master bedroom.
+Q: Did you think about the chances of getting caught?
+<Caught 2>
+INT: Sooner or later I was bound to get caught.
+Q: How worried were you about getting caught and sentenced?
+<Worried 2>
+INT: I get nervous about getting caught. I'm afraid of going to prison.
+Q: What kind of sentence did you expect if you were caught?
+<Sentence 2>
+INT: Probably jail time.
+Q: Was that typical of how you usually go about it?
+INT: Yes, pretty typical.
+Q: What kind of target do you look for?
+<Target 3>
+INT: Tall hedges hid the porch from the street.
+Q: What kind of target do you avoid?
+<Target 3>
+INT: I skip places that have an alarm. Neighbors watching is a problem. Heavy locks mean I move on.
+Q: How do you know your chances of being caught?
+<Aware>
+INT: I heard about people getting picked up. You see it on the news.
+Q: How do you usually dispose of the goods?
+<Dispose>
+INT: I sell to a fence.
+Q: Do you ever commit burglaries with other people?
+<Others>
+INT: I was by myself.

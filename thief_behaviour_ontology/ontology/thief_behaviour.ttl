@@ -1,0 +1,993 @@
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix tb: <https://example.org/thief-behaviour/ontology#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://example.org/thief-behaviour/ontology> a owl:Ontology ;
+    dct:title "Residential Burglar Behaviour Ontology"@en ;
+    rdfs:comment "Domain ontology for representing residential burglars' reported behaviour (motivation, target selection, preparation, entry, search, stolen property, disposal, risk and deterrence) and for explainable comparison of interviewees. Concepts are anchored to the interview guide and GOFER tags of ICPSR 6148 (Wright & Decker, St. Louis 1989-90). Similarity between interviewees is NOT crime linkage. Namespace is a placeholder."@en ;
+    owl:versionInfo "0.1.0" .
+
+tb:A_Opportunistic a owl:NamedIndividual,
+        tb:OffenceApproach ;
+    rdfs:label "Opportunistic offence"@en ;
+    tb:guideReference "Q59 option 1; <M.O.>" .
+
+tb:A_Planned a owl:NamedIndividual,
+        tb:OffenceApproach ;
+    rdfs:label "Planned offence"@en ;
+    tb:guideReference "Q59 option 3" .
+
+tb:A_Search a owl:NamedIndividual,
+        tb:OffenceApproach ;
+    rdfs:label "Search offence (located a target)"@en ;
+    tb:guideReference "Q59 option 2" .
+
+tb:CO_Alone a owl:NamedIndividual,
+        tb:CoOffendingArrangement ;
+    rdfs:label "Works alone"@en ;
+    tb:guideReference "Q55-56; <Others>" .
+
+tb:CO_WithOthers a owl:NamedIndividual,
+        tb:CoOffendingArrangement ;
+    rdfs:label "Works with others"@en ;
+    tb:guideReference "Q55-57; <Others>; <Group>" .
+
+tb:C_AffluentArea a owl:NamedIndividual,
+        tb:AreaCue ;
+    rdfs:label "Affluent area"@en ;
+    tb:cueIndicatesQuality tb:RewardMaximisation ;
+    tb:defaultRole "seek" ;
+    tb:guideReference "Q80 'signs of gentrification'" .
+
+tb:C_Alarm a owl:NamedIndividual,
+        tb:SecurityMeasureCue ;
+    rdfs:label "Alarm present"@en ;
+    tb:cueIndicatesQuality tb:RiskMinimisation ;
+    tb:defaultRole "avoid" ;
+    tb:guideReference "Q83 'presence of an alarm'" .
+
+tb:C_CloseToHome a owl:NamedIndividual,
+        tb:AreaCue ;
+    rdfs:label "Close to home"@en ;
+    tb:cueIndicatesQuality tb:EaseOfAccess ;
+    tb:defaultRole "seek" ;
+    tb:guideReference "Q60 'ease (e.g. close-by)'" .
+
+tb:C_Cover a owl:NamedIndividual,
+        tb:ConcealmentCue ;
+    rdfs:label "Cover / concealment"@en ;
+    tb:cueIndicatesQuality tb:RiskMinimisation ;
+    tb:defaultRole "seek" ;
+    tb:guideReference "Q82 'cover'; Q83 'overlooked at back or side'" .
+
+tb:C_Deterioration a owl:NamedIndividual,
+        tb:AreaCue ;
+    rdfs:label "Deteriorated / vacant property"@en ;
+    tb:cueIndicatesQuality tb:RewardMaximisation ;
+    tb:defaultRole "avoid" ;
+    tb:guideReference "Q81 'signs of deterioration'" .
+
+tb:C_Dog a owl:NamedIndividual,
+        tb:SecurityMeasureCue ;
+    rdfs:label "Dog present"@en ;
+    tb:cueIndicatesQuality tb:RiskMinimisation ;
+    tb:defaultRole "avoid" ;
+    tb:guideReference "Q83 'presence of a dog'" .
+
+tb:C_Locks a owl:NamedIndividual,
+        tb:SecurityMeasureCue ;
+    rdfs:label "Locks / storm windows"@en ;
+    tb:cueIndicatesQuality tb:EaseOfAccess ;
+    tb:defaultRole "avoid" ;
+    tb:guideReference "Q83 'window/door locks, storm windows'" .
+
+tb:C_Neighbours a owl:NamedIndividual,
+        tb:ObserverCue ;
+    rdfs:label "Neighbours present"@en ;
+    tb:cueIndicatesQuality tb:RiskMinimisation ;
+    tb:defaultRole "avoid" ;
+    tb:guideReference "Q83 'presence of neighbors'" .
+
+tb:C_OccupantsAway a owl:NamedIndividual,
+        tb:OccupancyCue ;
+    rdfs:label "Occupants away"@en ;
+    tb:cueIndicatesQuality tb:RiskMinimisation ;
+    tb:defaultRole "seek" ;
+    tb:guideReference "Q82 'signs that occupants are away'" .
+
+tb:C_Passersby a owl:NamedIndividual,
+        tb:ObserverCue ;
+    rdfs:label "Passers-by"@en ;
+    tb:cueIndicatesQuality tb:RiskMinimisation ;
+    tb:defaultRole "avoid" ;
+    tb:guideReference "Q83 'passers-by'" .
+
+tb:C_PolicePresence a owl:NamedIndividual,
+        tb:ObserverCue ;
+    rdfs:label "Police / neighbourhood-watch presence"@en ;
+    tb:cueIndicatesQuality tb:RiskMinimisation ;
+    tb:defaultRole "avoid" ;
+    tb:guideReference "Q81 'neighborhood watch areas, police patrols'" .
+
+tb:C_SignsOfOccupancy a owl:NamedIndividual,
+        tb:OccupancyCue ;
+    rdfs:label "Signs of occupancy"@en ;
+    tb:cueIndicatesQuality tb:RiskMinimisation ;
+    tb:defaultRole "avoid" ;
+    tb:guideReference "Q83 'signs of occupancy'" .
+
+tb:DET_ArrestFear a owl:NamedIndividual,
+        tb:DeterrentFactor ;
+    rdfs:label "Fear of arrest / prison"@en ;
+    tb:guideReference "Q67; Q94" .
+
+tb:D_DirectSale a owl:NamedIndividual,
+        tb:DirectDisposal ;
+    rdfs:label "Sells directly"@en ;
+    tb:guideReference "Q43 option 2" .
+
+tb:D_Fence a owl:NamedIndividual,
+        tb:IntermediaryDisposal ;
+    rdfs:label "Sells to a fence"@en ;
+    tb:guideReference "Q43 option 1; <Dispose>" .
+
+tb:D_Keeps a owl:NamedIndividual,
+        tb:RetentionOfGoods ;
+    rdfs:label "Keeps or gives away goods"@en ;
+    tb:guideReference "Q43 option 3 'other'" .
+
+tb:D_Pawn a owl:NamedIndividual,
+        tb:IntermediaryDisposal ;
+    rdfs:label "Pawns goods"@en ;
+    tb:guideReference "Q43 option 3 'other'" .
+
+tb:D_TradeForDrugs a owl:NamedIndividual,
+        tb:DirectDisposal ;
+    rdfs:label "Trades goods for drugs"@en ;
+    tb:guideReference "Q43 option 3 'other'" .
+
+tb:EP_Front a owl:NamedIndividual,
+        tb:EntryPoint ;
+    rdfs:label "Front of dwelling"@en ;
+    tb:guideReference "Q63; <Break>" .
+
+tb:EP_RearOrSide a owl:NamedIndividual,
+        tb:EntryPoint ;
+    rdfs:label "Rear or side of dwelling"@en ;
+    tb:guideReference "Q63; <Break>" .
+
+tb:E_BrokenWindow a owl:NamedIndividual,
+        tb:ForcedEntry ;
+    rdfs:label "Broke a window"@en ;
+    tb:guideReference "Q63; <Break>" .
+
+tb:E_ForcedDoor a owl:NamedIndividual,
+        tb:ForcedEntry ;
+    rdfs:label "Forced a door"@en ;
+    tb:guideReference "Q63; <Break>" .
+
+tb:E_Unlocked a owl:NamedIndividual,
+        tb:UnforcedEntry ;
+    rdfs:label "Entered through unlocked / open point"@en ;
+    tb:guideReference "Q63; <Break>" .
+
+tb:IR_HighValue a owl:NamedIndividual,
+        tb:ItemSelectionReason ;
+    rdfs:label "High value"@en ;
+    tb:guideReference "Q42" .
+
+tb:IR_Portable a owl:NamedIndividual,
+        tb:ItemSelectionReason ;
+    rdfs:label "Easy to carry"@en ;
+    tb:guideReference "Q42" .
+
+tb:IR_Resale a owl:NamedIndividual,
+        tb:ItemSelectionReason ;
+    rdfs:label "Easy to resell"@en ;
+    tb:guideReference "Q42" .
+
+tb:I_Cash a owl:NamedIndividual,
+        tb:ItemCategory ;
+    rdfs:label "Cash"@en ;
+    tb:guideReference "Overview 'items sought'; Q41" .
+
+tb:I_Electronics a owl:NamedIndividual,
+        tb:ItemCategory ;
+    rdfs:label "Electronics"@en ;
+    tb:guideReference "Overview 'items sought'; Q41" .
+
+tb:I_Firearms a owl:NamedIndividual,
+        tb:ItemCategory ;
+    rdfs:label "Firearms"@en ;
+    tb:guideReference "Overview 'items sought'; Q41" .
+
+tb:I_Jewelry a owl:NamedIndividual,
+        tb:ItemCategory ;
+    rdfs:label "Jewelry"@en ;
+    tb:guideReference "Overview 'items sought'; Q41" .
+
+tb:I_Medication a owl:NamedIndividual,
+        tb:ItemCategory ;
+    rdfs:label "Medication"@en ;
+    tb:guideReference "Overview 'items sought'; Q41" .
+
+tb:K_Media a owl:NamedIndividual,
+        tb:RiskKnowledgeSource ;
+    rdfs:label "Media reports"@en ;
+    tb:guideReference "Q86 option 3" .
+
+tb:K_OthersExperience a owl:NamedIndividual,
+        tb:RiskKnowledgeSource ;
+    rdfs:label "Experience of others"@en ;
+    tb:guideReference "Q86 option 2" .
+
+tb:K_OwnExperience a owl:NamedIndividual,
+        tb:RiskKnowledgeSource ;
+    rdfs:label "Own experience"@en ;
+    tb:guideReference "Q86 option 1" .
+
+tb:M_Expressive a owl:NamedIndividual,
+        tb:Motivation ;
+    rdfs:label "Expressive (excitement)"@en ;
+    tb:guideReference "Q58 option 2; Q90" .
+
+tb:M_Instrumental a owl:NamedIndividual,
+        tb:Motivation ;
+    rdfs:label "Instrumental / financial need"@en ;
+    tb:guideReference "Q58 option 1; <Motive>" .
+
+tb:M_PeerInfluence a owl:NamedIndividual,
+        tb:Motivation ;
+    rdfs:label "Influence of others"@en ;
+    tb:guideReference "Q58 option 3" .
+
+tb:M_PresentedOpportunity a owl:NamedIndividual,
+        tb:Motivation ;
+    rdfs:label "Presented opportunity"@en ;
+    tb:guideReference "Q58 option 4" .
+
+tb:M_SubstanceInfluence a owl:NamedIndividual,
+        tb:Motivation ;
+    rdfs:label "Influence of alcohol / drugs"@en ;
+    tb:guideReference "Q58 option 5" .
+
+tb:R_CertainCapture a owl:NamedIndividual,
+        tb:RiskPerceptionLevel ;
+    rdfs:label "Certain to be caught"@en ;
+    tb:guideReference "Q65 option 1" .
+
+tb:R_DidNotThink a owl:NamedIndividual,
+        tb:RiskPerceptionLevel ;
+    rdfs:label "Did not think about it"@en ;
+    tb:guideReference "Q65 option 4" .
+
+tb:R_NoChance a owl:NamedIndividual,
+        tb:RiskPerceptionLevel ;
+    rdfs:label "No chance of capture"@en ;
+    tb:guideReference "Q65 option 3" .
+
+tb:R_SomeChance a owl:NamedIndividual,
+        tb:RiskPerceptionLevel ;
+    rdfs:label "Some chance of capture"@en ;
+    tb:guideReference "Q65 option 2" .
+
+tb:SB_BedroomFirst a owl:NamedIndividual,
+        tb:SearchOrder ;
+    rdfs:label "Bedroom searched first"@en ;
+    tb:guideReference "Q64; <Probe>" .
+
+tb:SB_ExtendedStay a owl:NamedIndividual,
+        tb:TimeOnSite ;
+    rdfs:label "Unnecessarily extended stay"@en ;
+    tb:guideReference "Q89 'staying inside too long'; <Stupid>" .
+
+tb:SB_LivingAreaFirst a owl:NamedIndividual,
+        tb:SearchOrder ;
+    rdfs:label "Living area searched first"@en ;
+    tb:guideReference "Q64; <Probe>" .
+
+tb:SB_QuickInOut a owl:NamedIndividual,
+        tb:TimeOnSite ;
+    rdfs:label "Quick in-and-out"@en ;
+    tb:guideReference "Q64; Q89" .
+
+tb:SE_Incarceration a owl:NamedIndividual,
+        tb:ExpectedSentence ;
+    rdfs:label "Expected incarceration"@en ;
+    tb:guideReference "Q66 option 1" .
+
+tb:SE_Probation a owl:NamedIndividual,
+        tb:ExpectedSentence ;
+    rdfs:label "Expected probation"@en ;
+    tb:guideReference "Q66 option 2" .
+
+tb:SU_Alcohol a owl:NamedIndividual,
+        tb:SubstanceUse ;
+    rdfs:label "Alcohol use"@en ;
+    tb:guideReference "Q52; <Drink>" .
+
+tb:SU_Drugs a owl:NamedIndividual,
+        tb:SubstanceUse ;
+    rdfs:label "Illegal drug use"@en ;
+    tb:guideReference "Q22/Q46; <Drugs>" .
+
+tb:S_CheckedOccupancy a owl:NamedIndividual,
+        tb:SurveillanceBehaviour ;
+    rdfs:label "Checked whether anyone was home"@en ;
+    tb:guideReference "Q61; <Target>" .
+
+tb:S_InsiderInformation a owl:NamedIndividual,
+        tb:SurveillanceBehaviour ;
+    rdfs:label "Used information from another person"@en ;
+    tb:guideReference "Q38 ('tipster'); <Target>" .
+
+tb:S_ObservedProperty a owl:NamedIndividual,
+        tb:SurveillanceBehaviour ;
+    rdfs:label "Observed the property"@en ;
+    tb:guideReference "Q59/Q61; <Target>" .
+
+tb:W_NotWorried a owl:NamedIndividual,
+        tb:WorryState ;
+    rdfs:label "Not worried"@en ;
+    tb:guideReference "Q67 option 2" .
+
+tb:W_Worried a owl:NamedIndividual,
+        tb:WorryState ;
+    rdfs:label "Worried"@en ;
+    tb:guideReference "Q67 option 1" .
+
+tb:ageAtFirstBurglary a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "age at first burglary"@en ;
+    rdfs:comment "Guide Q25."@en ;
+    rdfs:domain tb:Offender ;
+    rdfs:range xsd:integer .
+
+tb:ageAtInterview a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "age at interview"@en ;
+    rdfs:domain tb:Offender ;
+    rdfs:range xsd:integer .
+
+tb:avoidsCue a owl:ObjectProperty ;
+    rdfs:label "avoids cue"@en ;
+    rdfs:comment "Cue the interviewee avoided."@en ;
+    rdfs:domain tb:Account ;
+    rdfs:range tb:TargetCue ;
+    rdfs:subPropertyOf tb:hasBehaviourConcept .
+
+tb:basisNote a owl:DatatypeProperty ;
+    rdfs:label "basis note"@en ;
+    rdfs:domain tb:SimilarityAssessment ;
+    rdfs:range xsd:string .
+
+tb:burglaryArrestCount a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "burglary arrest count"@en ;
+    rdfs:comment "Guide Q10-11."@en ;
+    rdfs:domain tb:Offender ;
+    rdfs:range xsd:integer .
+
+tb:caseId a owl:DatatypeProperty ;
+    rdfs:label "case id"@en ;
+    rdfs:domain tb:SourceSegment ;
+    rdfs:range xsd:string .
+
+tb:commonDimensionCount a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "common dimension count"@en ;
+    rdfs:domain tb:SimilarityAssessment ;
+    rdfs:range xsd:integer .
+
+tb:comparedOffender a owl:ObjectProperty ;
+    rdfs:label "compared offender"@en ;
+    rdfs:domain tb:SimilarityAssessment ;
+    rdfs:range tb:Offender .
+
+tb:contextTag a owl:DatatypeProperty ;
+    rdfs:label "context tag"@en ;
+    rdfs:comment "GOFER tag in force for this segment, if any."@en ;
+    rdfs:domain tb:SourceSegment ;
+    rdfs:range xsd:string .
+
+tb:cueIndicatesQuality a owl:ObjectProperty ;
+    rdfs:label "cue indicates quality"@en ;
+    rdfs:comment "Schema-level mapping taken from how guide Q80-83 groups example cues under low risk / high reward / ease."@en ;
+    rdfs:domain tb:TargetCue ;
+    rdfs:range tb:TargetQuality .
+
+tb:defaultRole a owl:AnnotationProperty .
+
+tb:derivedFromFact a owl:ObjectProperty ;
+    rdfs:label "derived from fact"@en ;
+    rdfs:comment "Inference premise."@en ;
+    rdfs:domain tb:ExtractedFact ;
+    rdfs:range tb:ExtractedFact ;
+    rdfs:subPropertyOf tb:hasProvenance .
+
+tb:disposesVia a owl:ObjectProperty ;
+    rdfs:label "disposes via"@en ;
+    rdfs:domain tb:Account ;
+    rdfs:range tb:DisposalMethod ;
+    rdfs:subPropertyOf tb:hasBehaviourConcept .
+
+tb:emphasisesTargetQuality a owl:ObjectProperty ;
+    rdfs:label "emphasises target quality"@en ;
+    rdfs:comment "INFERRED from cues via cueIndicatesQuality."@en ;
+    rdfs:domain tb:Account ;
+    rdfs:range tb:TargetQuality ;
+    rdfs:subPropertyOf tb:hasBehaviourConcept .
+
+tb:employmentStatus a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "employment status"@en ;
+    rdfs:domain tb:Offender ;
+    rdfs:range xsd:string .
+
+tb:exhibitsBehaviourPattern a owl:ObjectProperty ;
+    rdfs:label "exhibits behaviour pattern"@en ;
+    rdfs:comment "INFERRED by clustering."@en ;
+    rdfs:domain tb:Offender ;
+    rdfs:range tb:BehaviouralPattern .
+
+tb:exhibitsSearchBehaviour a owl:ObjectProperty ;
+    rdfs:label "exhibits search behaviour"@en ;
+    rdfs:domain tb:Account ;
+    rdfs:range tb:SearchBehaviour ;
+    rdfs:subPropertyOf tb:hasBehaviourConcept .
+
+tb:expectsSentence a owl:ObjectProperty ;
+    rdfs:label "expects sentence"@en ;
+    rdfs:domain tb:Account ;
+    rdfs:range tb:ExpectedSentence ;
+    rdfs:subPropertyOf tb:hasBehaviourConcept .
+
+tb:expressesWorry a owl:ObjectProperty ;
+    rdfs:label "expresses worry"@en ;
+    rdfs:domain tb:Account ;
+    rdfs:range tb:WorryState ;
+    rdfs:subPropertyOf tb:hasBehaviourConcept .
+
+tb:extractionConfidence a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "extraction confidence"@en ;
+    rdfs:comment "Heuristic 0-1 score, not a calibrated probability."@en ;
+    rdfs:domain tb:ExtractedFact ;
+    rdfs:range xsd:decimal .
+
+tb:extractionMethod a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "extraction method"@en ;
+    rdfs:domain tb:ExtractedFact ;
+    rdfs:range xsd:string .
+
+tb:factStatus a owl:DatatypeProperty ;
+    rdfs:label "fact status"@en ;
+    rdfs:comment "'conflicting' when affirmed and negated statements co-occur."@en ;
+    rdfs:domain tb:ExtractedFact ;
+    rdfs:range xsd:string .
+
+tb:fencePercentOfValue a owl:DatatypeProperty ;
+    rdfs:label "fence percent of value"@en ;
+    rdfs:comment "Guide Q45."@en ;
+    rdfs:domain tb:Account ;
+    rdfs:range xsd:integer .
+
+tb:followsApproach a owl:ObjectProperty ;
+    rdfs:label "follows approach"@en ;
+    rdfs:domain tb:Account ;
+    rdfs:range tb:OffenceApproach ;
+    rdfs:subPropertyOf tb:hasBehaviourConcept .
+
+tb:frameBasis a owl:DatatypeProperty ;
+    rdfs:label "frame basis"@en ;
+    rdfs:comment "How the Account frame was determined."@en ;
+    rdfs:domain tb:ExtractedFact ;
+    rdfs:range xsd:string .
+
+tb:guideReference a owl:AnnotationProperty ;
+    rdfs:comment "Interview-guide question or GOFER tag that supports this term." .
+
+tb:hasAccount a owl:ObjectProperty ;
+    rdfs:label "has account"@en ;
+    rdfs:comment "Links an offender to a reference frame."@en ;
+    rdfs:domain tb:Offender ;
+    rdfs:range tb:Account ;
+    owl:inverseOf tb:belongsToOffender .
+
+tb:hasDependentChildren a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "has dependent children"@en ;
+    rdfs:domain tb:Offender ;
+    rdfs:range xsd:boolean .
+
+tb:hasDistinguishingConcept a owl:ObjectProperty ;
+    rdfs:label "has distinguishing concept"@en ;
+    rdfs:domain tb:BehaviouralPattern ;
+    rdfs:range tb:BehaviouralConcept .
+
+tb:hasEvidence a owl:ObjectProperty ;
+    rdfs:label "has evidence"@en ;
+    rdfs:domain tb:ExtractedFact ;
+    rdfs:range tb:Evidence ;
+    rdfs:subPropertyOf tb:hasProvenance .
+
+tb:hasInterview a owl:ObjectProperty ;
+    rdfs:label "has interview"@en ;
+    rdfs:domain tb:Offender ;
+    rdfs:range tb:InterviewSource .
+
+tb:hasMotivation a owl:ObjectProperty ;
+    rdfs:label "has motivation"@en ;
+    rdfs:domain tb:Account ;
+    rdfs:range tb:Motivation ;
+    rdfs:subPropertyOf tb:hasBehaviourConcept .
+
+tb:isDeterredBy a owl:ObjectProperty ;
+    rdfs:label "is deterred by"@en ;
+    rdfs:comment "Explicitly reported deterrent (e.g. fear of prison)."@en ;
+    rdfs:domain tb:Account ;
+    rdfs:range tb:DeterrentFactor ;
+    rdfs:subPropertyOf tb:hasBehaviourConcept .
+
+tb:isSyntheticRecord a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "is synthetic record"@en ;
+    rdfs:comment "TRUE when the record is a fabricated test fixture."@en ;
+    rdfs:domain tb:InterviewSource ;
+    rdfs:range xsd:boolean .
+
+tb:knowsRiskThrough a owl:ObjectProperty ;
+    rdfs:label "knows risk through"@en ;
+    rdfs:domain tb:Account ;
+    rdfs:range tb:RiskKnowledgeSource ;
+    rdfs:subPropertyOf tb:hasBehaviourConcept .
+
+tb:lineNumber a owl:DatatypeProperty ;
+    rdfs:label "line number"@en ;
+    rdfs:domain tb:SourceSegment ;
+    rdfs:range xsd:integer .
+
+tb:maritalStatus a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "marital status"@en ;
+    rdfs:domain tb:Offender ;
+    rdfs:range xsd:string .
+
+tb:matchedText a owl:DatatypeProperty ;
+    rdfs:label "matched text"@en ;
+    rdfs:comment "Exact span that triggered the extraction."@en ;
+    rdfs:domain tb:Evidence ;
+    rdfs:range xsd:string .
+
+tb:memberCount a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "member count"@en ;
+    rdfs:domain tb:BehaviouralPattern ;
+    rdfs:range xsd:integer .
+
+tb:patternLabel a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "pattern label"@en ;
+    rdfs:comment "Neutral numbered label."@en ;
+    rdfs:domain tb:BehaviouralPattern ;
+    rdfs:range xsd:string .
+
+tb:perceivesRisk a owl:ObjectProperty ;
+    rdfs:label "perceives risk"@en ;
+    rdfs:domain tb:Account ;
+    rdfs:range tb:RiskPerceptionLevel ;
+    rdfs:subPropertyOf tb:hasBehaviourConcept .
+
+tb:performsSurveillance a owl:ObjectProperty ;
+    rdfs:label "performs surveillance"@en ;
+    rdfs:domain tb:Account ;
+    rdfs:range tb:SurveillanceBehaviour ;
+    rdfs:subPropertyOf tb:hasBehaviourConcept .
+
+tb:polarity a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "polarity"@en ;
+    rdfs:comment "'affirmed' or 'negated' (explicit denial)."@en ;
+    rdfs:domain tb:ExtractedFact ;
+    rdfs:range xsd:string .
+
+tb:precedingQuestion a owl:DatatypeProperty ;
+    rdfs:label "preceding question"@en ;
+    rdfs:domain tb:SourceSegment ;
+    rdfs:range xsd:string .
+
+tb:race a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "race"@en ;
+    rdfs:comment "Defined because the study recorded it; not populated in the synthetic fixture."@en ;
+    rdfs:domain tb:Offender ;
+    rdfs:range xsd:string .
+
+tb:reportedAsTypical a owl:DatatypeProperty ;
+    rdfs:label "reported as typical"@en ;
+    rdfs:comment "Guide Part 4."@en ;
+    rdfs:domain tb:Account ;
+    rdfs:range xsd:boolean .
+
+tb:seeksCue a owl:ObjectProperty ;
+    rdfs:label "seeks cue"@en ;
+    rdfs:comment "Cue the interviewee looked for."@en ;
+    rdfs:domain tb:Account ;
+    rdfs:range tb:TargetCue ;
+    rdfs:subPropertyOf tb:hasBehaviourConcept .
+
+tb:seeksItem a owl:ObjectProperty ;
+    rdfs:label "seeks item"@en ;
+    rdfs:comment "Item reported as looked for / targeted."@en ;
+    rdfs:domain tb:Account ;
+    rdfs:range tb:ItemCategory ;
+    rdfs:subPropertyOf tb:hasBehaviourConcept .
+
+tb:segmentText a owl:DatatypeProperty ;
+    rdfs:label "segment text"@en ;
+    rdfs:comment "Verbatim response text."@en ;
+    rdfs:domain tb:SourceSegment ;
+    rdfs:range xsd:string .
+
+tb:selectsItemBecause a owl:ObjectProperty ;
+    rdfs:label "selects item because"@en ;
+    rdfs:domain tb:Account ;
+    rdfs:range tb:ItemSelectionReason ;
+    rdfs:subPropertyOf tb:hasBehaviourConcept .
+
+tb:sex a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "sex"@en ;
+    rdfs:domain tb:Offender ;
+    rdfs:range xsd:string .
+
+tb:sharedConcept a owl:ObjectProperty ;
+    rdfs:label "shared concept"@en ;
+    rdfs:domain tb:SimilarityAssessment ;
+    rdfs:range tb:BehaviouralConcept .
+
+tb:similarityScore a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "similarity score"@en ;
+    rdfs:comment "Jaccard similarity over commonly observed dimensions."@en ;
+    rdfs:domain tb:SimilarityAssessment ;
+    rdfs:range xsd:decimal .
+
+tb:statesAbsenceOf a owl:ObjectProperty ;
+    rdfs:label "states absence of"@en ;
+    rdfs:comment "The interviewee EXPLICITLY denied this concept. Missing information is never encoded with this property."@en ;
+    rdfs:domain [ a owl:Class ;
+            owl:unionOf ( tb:Offender tb:Account ) ] ;
+    rdfs:range tb:BehaviouralConcept .
+
+tb:stealsItem a owl:ObjectProperty ;
+    rdfs:label "steals item"@en ;
+    rdfs:comment "Item reported as actually taken."@en ;
+    rdfs:domain tb:Account ;
+    rdfs:range tb:ItemCategory ;
+    rdfs:subPropertyOf tb:hasBehaviourConcept .
+
+tb:timeInsideMinutes a owl:DatatypeProperty ;
+    rdfs:label "time inside (minutes)"@en ;
+    rdfs:domain tb:Account ;
+    rdfs:range xsd:integer .
+
+tb:usesEntryMethod a owl:ObjectProperty ;
+    rdfs:label "uses entry method"@en ;
+    rdfs:domain tb:Account ;
+    rdfs:range tb:EntryMethod ;
+    rdfs:subPropertyOf tb:hasBehaviourConcept .
+
+tb:usesEntryPoint a owl:ObjectProperty ;
+    rdfs:label "uses entry point"@en ;
+    rdfs:domain tb:Account ;
+    rdfs:range tb:EntryPoint ;
+    rdfs:subPropertyOf tb:hasBehaviourConcept .
+
+tb:usesSubstance a owl:ObjectProperty ;
+    rdfs:label "uses substance"@en ;
+    rdfs:domain tb:Offender ;
+    rdfs:range tb:SubstanceUse ;
+    rdfs:subPropertyOf tb:hasBehaviourConcept .
+
+tb:worksWith a owl:ObjectProperty ;
+    rdfs:label "works with"@en ;
+    rdfs:domain tb:Account ;
+    rdfs:range tb:CoOffendingArrangement ;
+    rdfs:subPropertyOf tb:hasBehaviourConcept .
+
+tb:ConcealmentCue a owl:Class ;
+    rdfs:label "Concealment cue"@en ;
+    rdfs:comment "Cue about cover / visibility."@en ;
+    rdfs:subClassOf tb:TargetCue .
+
+tb:FirstBurglaryAccount a owl:Class ;
+    rdfs:label "First-burglary account"@en ;
+    rdfs:comment "Answers about the first residential burglary (guide Q26; GOFER tags numbered 1)."@en ;
+    rdfs:subClassOf tb:Account .
+
+tb:MostRecentBurglaryAccount a owl:Class ;
+    rdfs:label "Most-recent-burglary account"@en ;
+    rdfs:comment "Answers about the most recent undetected burglary (guide Part 3)."@en ;
+    rdfs:subClassOf tb:Account .
+
+tb:RetentionOfGoods a owl:Class ;
+    rdfs:label "Retention of goods"@en ;
+    rdfs:comment "Goods kept or given away."@en ;
+    rdfs:subClassOf tb:DisposalMethod .
+
+tb:TypicalApproachAccount a owl:Class ;
+    rdfs:label "Typical-approach account"@en ;
+    rdfs:comment "Answers about the general / typical approach in the most recent period of offending (guide Parts 4-5)."@en ;
+    rdfs:subClassOf tb:Account .
+
+tb:anonymisedId a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "anonymised id"@en ;
+    rdfs:domain tb:Offender ;
+    rdfs:range xsd:string .
+
+tb:derivedFromSegment a owl:FunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:label "derived from segment"@en ;
+    rdfs:domain tb:Evidence ;
+    rdfs:range tb:SourceSegment .
+
+tb:evidenceType a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "evidence type"@en ;
+    rdfs:comment "'directlyStated' or 'inferred'."@en ;
+    rdfs:domain tb:ExtractedFact ;
+    rdfs:range xsd:string .
+
+tb:fromInterview a owl:FunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:label "from interview"@en ;
+    rdfs:domain tb:SourceSegment ;
+    rdfs:range tb:InterviewSource .
+
+tb:DirectDisposal a owl:Class ;
+    rdfs:label "Direct disposal"@en ;
+    rdfs:comment "Direct sale or trade."@en ;
+    rdfs:subClassOf tb:DisposalMethod .
+
+tb:EaseOfAccess a owl:NamedIndividual,
+        tb:TargetQuality ;
+    rdfs:label "Ease of access (ease)"@en ;
+    tb:guideReference "Q60-61, Q82-83 'ease'" .
+
+tb:IntermediaryDisposal a owl:Class ;
+    rdfs:label "Disposal via intermediary"@en ;
+    rdfs:comment "Fence or pawn."@en ;
+    rdfs:subClassOf tb:DisposalMethod .
+
+tb:OccupancyCue a owl:Class ;
+    rdfs:label "Occupancy cue"@en ;
+    rdfs:comment "Cue about whether occupants are present."@en ;
+    rdfs:subClassOf tb:TargetCue .
+
+tb:RewardMaximisation a owl:NamedIndividual,
+        tb:TargetQuality ;
+    rdfs:label "Reward maximisation (high reward)"@en ;
+    tb:guideReference "Q60-61, Q82-83 'high reward'" .
+
+tb:SearchOrder a owl:Class ;
+    rdfs:label "Search order"@en ;
+    rdfs:comment "Where the search started."@en ;
+    rdfs:subClassOf tb:SearchBehaviour .
+
+tb:TimeOnSite a owl:Class ;
+    rdfs:label "Time on site"@en ;
+    rdfs:comment "Qualitative description of time spent inside."@en ;
+    rdfs:subClassOf tb:SearchBehaviour .
+
+tb:UnforcedEntry a owl:Class ;
+    rdfs:label "Unforced entry"@en ;
+    rdfs:comment "Entry through an unlocked or open point."@en ;
+    rdfs:subClassOf tb:EntryMethod .
+
+tb:belongsToOffender a owl:FunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:label "belongs to offender"@en ;
+    rdfs:comment "Inverse of hasAccount."@en ;
+    rdfs:domain tb:Account ;
+    rdfs:range tb:Offender .
+
+tb:hasProvenance a owl:ObjectProperty ;
+    rdfs:label "has provenance"@en ;
+    rdfs:comment "Super-property of hasEvidence and derivedFromFact."@en ;
+    rdfs:domain tb:ExtractedFact ;
+    rdfs:range owl:Thing .
+
+tb:AreaCue a owl:Class ;
+    rdfs:label "Area cue"@en ;
+    rdfs:comment "Cue about the neighbourhood (affluence, proximity, deterioration)."@en ;
+    rdfs:subClassOf tb:TargetCue .
+
+tb:ForcedEntry a owl:Class ;
+    rdfs:label "Forced entry"@en ;
+    rdfs:comment "Entry by force."@en ;
+    rdfs:subClassOf tb:EntryMethod .
+
+tb:ObserverCue a owl:Class ;
+    rdfs:label "Observer / police presence"@en ;
+    rdfs:comment "Neighbours, passers-by, police or neighbourhood-watch presence."@en ;
+    rdfs:subClassOf tb:DeterrentFactor,
+        tb:TargetCue .
+
+tb:SecurityMeasureCue a owl:Class ;
+    rdfs:label "Security measure"@en ;
+    rdfs:comment "Physical security: dog, alarm, locks."@en ;
+    rdfs:subClassOf tb:DeterrentFactor,
+        tb:TargetCue .
+
+tb:CoOffendingArrangement a owl:Class ;
+    rdfs:label "Co-offending arrangement"@en ;
+    rdfs:comment "Working alone or with others (guide Q55-57)."@en ;
+    rdfs:subClassOf tb:BehaviouralConcept .
+
+tb:DeterrentFactor a owl:Class ;
+    rdfs:label "Deterrent factor"@en ;
+    rdfs:comment "Anything the interviewee reports as discouraging or preventing a burglary."@en ;
+    rdfs:subClassOf tb:BehaviouralConcept .
+
+tb:EntryMethod a owl:Class ;
+    rdfs:label "Entry method"@en ;
+    rdfs:comment "How the interviewee gained entry (guide Q63)."@en ;
+    rdfs:subClassOf tb:BehaviouralConcept .
+
+tb:EntryPoint a owl:Class ;
+    rdfs:label "Entry point"@en ;
+    rdfs:comment "Part of the dwelling used to enter."@en ;
+    rdfs:subClassOf tb:BehaviouralConcept .
+
+tb:Evidence a owl:Class ;
+    rdfs:label "Evidence"@en ;
+    rdfs:comment "Link between an extracted fact and the exact text span in a source segment that supports it."@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:cardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onProperty tb:derivedFromSegment ] .
+
+tb:ExpectedSentence a owl:Class ;
+    rdfs:label "Expected sentence"@en ;
+    rdfs:comment "Guide Q66."@en ;
+    rdfs:subClassOf tb:BehaviouralConcept .
+
+tb:InterviewSource a owl:Class ;
+    rdfs:label "Interview source"@en ;
+    rdfs:comment "One interview transcript."@en .
+
+tb:SearchBehaviour a owl:Class ;
+    rdfs:label "Search behaviour"@en ;
+    rdfs:comment "What the interviewee did after entering (guide Q64; GOFER <Probe>, <Stupid>)."@en ;
+    rdfs:subClassOf tb:BehaviouralConcept .
+
+tb:SubstanceUse a owl:Class ;
+    rdfs:label "Substance use"@en ;
+    rdfs:comment "Drug or alcohol use (guide Q22-24, Q46-54)."@en ;
+    rdfs:subClassOf tb:BehaviouralConcept .
+
+tb:WorryState a owl:Class ;
+    rdfs:label "Worry about capture"@en ;
+    rdfs:comment "Guide Q67."@en ;
+    rdfs:subClassOf tb:BehaviouralConcept .
+
+tb:BehaviouralPattern a owl:Class ;
+    rdfs:label "Behavioural pattern"@en ;
+    rdfs:comment "A data-derived group of behaviourally similar interviewees. Numbered, never given a personality label."@en .
+
+tb:DisposalMethod a owl:Class ;
+    rdfs:label "Disposal method"@en ;
+    rdfs:comment "What happens to stolen goods (guide Q43-45)."@en ;
+    rdfs:subClassOf tb:BehaviouralConcept .
+
+tb:ItemSelectionReason a owl:Class ;
+    rdfs:label "Item selection reason"@en ;
+    rdfs:comment "Why particular items are chosen (guide Q42)."@en ;
+    rdfs:subClassOf tb:BehaviouralConcept .
+
+tb:OffenceApproach a owl:Class ;
+    rdfs:label "Offence approach"@en ;
+    rdfs:comment "What happened after the decision to offend (guide Q59)."@en ;
+    rdfs:subClassOf tb:BehaviouralConcept .
+
+tb:RiskKnowledgeSource a owl:Class ;
+    rdfs:label "Source of risk knowledge"@en ;
+    rdfs:comment "Guide Q86 (<Aware>)."@en ;
+    rdfs:subClassOf tb:BehaviouralConcept .
+
+tb:SurveillanceBehaviour a owl:Class ;
+    rdfs:label "Surveillance / preparation behaviour"@en ;
+    rdfs:comment "Behaviour before the offence used to observe or learn about a target."@en ;
+    rdfs:subClassOf tb:BehaviouralConcept .
+
+tb:RiskPerceptionLevel a owl:Class ;
+    rdfs:label "Perceived chance of capture"@en ;
+    rdfs:comment "Guide Q65, Q84-85."@en ;
+    rdfs:subClassOf tb:BehaviouralConcept .
+
+tb:SimilarityAssessment a owl:Class ;
+    rdfs:label "Similarity assessment"@en ;
+    rdfs:comment "An explainable behavioural similarity between two interviewees. NOT evidence of co-offending or identity."@en .
+
+tb:TargetQuality a owl:Class ;
+    rdfs:label "Target quality"@en ;
+    rdfs:comment "Low risk / high reward / ease - the three framings used in the guide (Q60-61, Q80-83)."@en ;
+    rdfs:subClassOf tb:BehaviouralConcept .
+
+tb:Motivation a owl:Class ;
+    rdfs:label "Motivation"@en ;
+    rdfs:comment "Reason for committing a burglary (guide Q58, Q90)."@en ;
+    rdfs:subClassOf tb:BehaviouralConcept .
+
+tb:ItemCategory a owl:Class ;
+    rdfs:label "Item category"@en ;
+    rdfs:comment "Category of property sought or stolen."@en ;
+    rdfs:subClassOf tb:BehaviouralConcept .
+
+tb:RiskMinimisation a owl:NamedIndividual,
+        tb:TargetQuality ;
+    rdfs:label "Risk minimisation (low risk)"@en ;
+    tb:guideReference "Q60-61, Q82-83 'low risk'" .
+
+tb:SourceSegment a owl:Class ;
+    rdfs:label "Source segment"@en ;
+    rdfs:comment "One response line (INT:) of a transcript, kept verbatim for traceability."@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:cardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onProperty tb:fromInterview ] .
+
+tb:TargetCue a owl:Class ;
+    rdfs:label "Target or area cue"@en ;
+    rdfs:comment "An observable characteristic of an area or residence that the offender seeks or avoids."@en ;
+    rdfs:subClassOf tb:BehaviouralConcept .
+
+tb:ExtractedFact a owl:Class ;
+    rdfs:label "Extracted fact"@en ;
+    rdfs:comment "Reified statement carrying provenance, evidence type, polarity and confidence."@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:cardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onProperty tb:evidenceType ],
+        rdf:Statement .
+
+tb:Offender a owl:Class ;
+    rdfs:label "Offender"@en ;
+    rdfs:comment "An interviewed residential burglar, identified only by an anonymised identifier."@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:cardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onProperty tb:anonymisedId ] .
+
+tb:hasBehaviourConcept a owl:ObjectProperty ;
+    rdfs:label "has behaviour concept"@en ;
+    rdfs:comment "Super-property of the behavioural relations."@en ;
+    rdfs:domain [ a owl:Class ;
+            owl:unionOf ( tb:Offender tb:Account ) ] ;
+    rdfs:range tb:BehaviouralConcept .
+
+tb:BehaviouralConcept a owl:Class ;
+    rdfs:label "Behavioural concept"@en ;
+    rdfs:comment "Controlled-vocabulary concept describing something an interviewee reported."@en .
+
+tb:Account a owl:Class ;
+    rdfs:label "Account"@en ;
+    rdfs:comment "A reference frame within one interview (first burglary, most recent burglary, typical approach). Behavioural facts attach to an Account so that the same person can answer differently for different frames."@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:cardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onProperty tb:belongsToOffender ] .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( tb:Offender tb:Account tb:InterviewSource tb:SourceSegment tb:Evidence tb:ExtractedFact tb:BehaviouralConcept tb:BehaviouralPattern tb:SimilarityAssessment ) .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( tb:FirstBurglaryAccount tb:MostRecentBurglaryAccount tb:TypicalApproachAccount ) .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( tb:Motivation tb:OffenceApproach tb:SurveillanceBehaviour tb:TargetQuality tb:TargetCue tb:EntryMethod tb:EntryPoint tb:SearchBehaviour tb:ItemCategory tb:ItemSelectionReason tb:DisposalMethod tb:RiskPerceptionLevel tb:WorryState tb:ExpectedSentence tb:RiskKnowledgeSource tb:SubstanceUse tb:CoOffendingArrangement ) .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( tb:ForcedEntry tb:UnforcedEntry ) .
+

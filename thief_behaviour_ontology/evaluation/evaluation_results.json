@@ -1,0 +1,1214 @@
+{
+ "ontology": {
+  "turtle_and_rdfxml_isomorphic": true,
+  "ontology_triples": 885,
+  "classes": 42,
+  "properties": 65,
+  "classes_without_label": [],
+  "properties_without_domain_or_range": [],
+  "vocabulary_individuals": 64,
+  "individuals_with_undeclared_class": [],
+  "domain_range_violations": 0,
+  "domain_range_examples": [],
+  "triples_before_closure": 13163,
+  "triples_after_owlrl_closure": 23205,
+  "disjointness_violations_after_closure": 0,
+  "shacl_conforms": true,
+  "shacl_report": ""
+ },
+ "extraction": {
+  "overall": {
+   "precision": 0.992,
+   "recall": 0.917,
+   "f1": 0.953,
+   "tp": 386,
+   "fp": 3,
+   "fn": 35
+  },
+  "by_property": {
+   "avoidsCue": {
+    "precision": 1.0,
+    "recall": 0.929,
+    "f1": 0.963,
+    "tp": 26,
+    "fp": 0,
+    "fn": 2
+   },
+   "disposesVia": {
+    "precision": 0.96,
+    "recall": 1.0,
+    "f1": 0.98,
+    "tp": 24,
+    "fp": 1,
+    "fn": 0
+   },
+   "exhibitsSearchBehaviour": {
+    "precision": 1.0,
+    "recall": 0.958,
+    "f1": 0.979,
+    "tp": 23,
+    "fp": 0,
+    "fn": 1
+   },
+   "expectsSentence": {
+    "precision": 1.0,
+    "recall": 0.688,
+    "f1": 0.815,
+    "tp": 11,
+    "fp": 0,
+    "fn": 5
+   },
+   "expressesWorry": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "tp": 18,
+    "fp": 0,
+    "fn": 0
+   },
+   "fencePercentOfValue": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "tp": 2,
+    "fp": 0,
+    "fn": 0
+   },
+   "followsApproach": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "tp": 17,
+    "fp": 0,
+    "fn": 0
+   },
+   "hasMotivation": {
+    "precision": 1.0,
+    "recall": 0.829,
+    "f1": 0.906,
+    "tp": 29,
+    "fp": 0,
+    "fn": 6
+   },
+   "isDeterredBy": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "tp": 5,
+    "fp": 0,
+    "fn": 0
+   },
+   "knowsRiskThrough": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "tp": 23,
+    "fp": 0,
+    "fn": 0
+   },
+   "perceivesRisk": {
+    "precision": 1.0,
+    "recall": 0.765,
+    "f1": 0.867,
+    "tp": 13,
+    "fp": 0,
+    "fn": 4
+   },
+   "performsSurveillance": {
+    "precision": 1.0,
+    "recall": 0.933,
+    "f1": 0.966,
+    "tp": 14,
+    "fp": 0,
+    "fn": 1
+   },
+   "reportedAsTypical": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "tp": 17,
+    "fp": 0,
+    "fn": 0
+   },
+   "seeksCue": {
+    "precision": 1.0,
+    "recall": 0.738,
+    "f1": 0.849,
+    "tp": 31,
+    "fp": 0,
+    "fn": 11
+   },
+   "seeksItem": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "tp": 20,
+    "fp": 0,
+    "fn": 0
+   },
+   "selectsItemBecause": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "tp": 19,
+    "fp": 0,
+    "fn": 0
+   },
+   "statesAbsenceOf": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "tp": 15,
+    "fp": 0,
+    "fn": 0
+   },
+   "stealsItem": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "tp": 8,
+    "fp": 0,
+    "fn": 0
+   },
+   "timeInsideMinutes": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "tp": 1,
+    "fp": 0,
+    "fn": 0
+   },
+   "usesEntryMethod": {
+    "precision": 0.933,
+    "recall": 0.737,
+    "f1": 0.824,
+    "tp": 14,
+    "fp": 1,
+    "fn": 5
+   },
+   "usesEntryPoint": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "tp": 12,
+    "fp": 0,
+    "fn": 0
+   },
+   "usesSubstance": {
+    "precision": 0.947,
+    "recall": 1.0,
+    "f1": 0.973,
+    "tp": 18,
+    "fp": 1,
+    "fn": 0
+   },
+   "worksWith": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "tp": 26,
+    "fp": 0,
+    "fn": 0
+   }
+  },
+  "tagged_cases": {
+   "precision": 0.992,
+   "recall": 0.915,
+   "f1": 0.952,
+   "cases": 19
+  },
+  "untagged_case_only": {
+   "precision": 1.0,
+   "recall": 0.947,
+   "f1": 0.973,
+   "cases": 1
+  },
+  "false_positives": [
+   [
+    "S003",
+    "Offender",
+    "usesSubstance",
+    "SU_Drugs",
+    "affirmed"
+   ],
+   [
+    "S008",
+    "MostRecent",
+    "usesEntryMethod",
+    "E_BrokenWindow",
+    "affirmed"
+   ],
+   [
+    "S013",
+    "Typical",
+    "disposesVia",
+    "D_Fence",
+    "affirmed"
+   ]
+  ],
+  "false_negatives": [
+   [
+    "S001",
+    "MostRecent",
+    "expectsSentence",
+    "SE_Probation",
+    "affirmed"
+   ],
+   [
+    "S001",
+    "MostRecent",
+    "seeksCue",
+    "C_OccupantsAway",
+    "affirmed"
+   ],
+   [
+    "S001",
+    "Typical",
+    "seeksCue",
+    "C_OccupantsAway",
+    "affirmed"
+   ],
+   [
+    "S003",
+    "MostRecent",
+    "exhibitsSearchBehaviour",
+    "SB_QuickInOut",
+    "affirmed"
+   ],
+   [
+    "S003",
+    "MostRecent",
+    "perceivesRisk",
+    "R_SomeChance",
+    "affirmed"
+   ],
+   [
+    "S004",
+    "MostRecent",
+    "hasMotivation",
+    "M_SubstanceInfluence",
+    "affirmed"
+   ],
+   [
+    "S005",
+    "MostRecent",
+    "hasMotivation",
+    "M_PresentedOpportunity",
+    "affirmed"
+   ],
+   [
+    "S005",
+    "MostRecent",
+    "seeksCue",
+    "C_AffluentArea",
+    "affirmed"
+   ],
+   [
+    "S005",
+    "MostRecent",
+    "usesEntryMethod",
+    "E_Unlocked",
+    "affirmed"
+   ],
+   [
+    "S006",
+    "MostRecent",
+    "usesEntryMethod",
+    "E_Unlocked",
+    "affirmed"
+   ],
+   [
+    "S006",
+    "Typical",
+    "avoidsCue",
+    "C_PolicePresence",
+    "affirmed"
+   ],
+   [
+    "S007",
+    "MostRecent",
+    "seeksCue",
+    "C_OccupantsAway",
+    "affirmed"
+   ],
+   [
+    "S007",
+    "Typical",
+    "seeksCue",
+    "C_OccupantsAway",
+    "affirmed"
+   ],
+   [
+    "S008",
+    "MostRecent",
+    "usesEntryMethod",
+    "E_Unlocked",
+    "affirmed"
+   ],
+   [
+    "S009",
+    "MostRecent",
+    "expectsSentence",
+    "SE_Probation",
+    "affirmed"
+   ],
+   [
+    "S009",
+    "MostRecent",
+    "perceivesRisk",
+    "R_CertainCapture",
+    "affirmed"
+   ],
+   [
+    "S009",
+    "Typical",
+    "avoidsCue",
+    "C_PolicePresence",
+    "affirmed"
+   ],
+   [
+    "S009",
+    "Typical",
+    "seeksCue",
+    "C_OccupantsAway",
+    "affirmed"
+   ],
+   [
+    "S010",
+    "MostRecent",
+    "perceivesRisk",
+    "R_SomeChance",
+    "affirmed"
+   ],
+   [
+    "S012",
+    "MostRecent",
+    "expectsSentence",
+    "SE_Probation",
+    "affirmed"
+   ],
+   [
+    "S013",
+    "First",
+    "hasMotivation",
+    "M_PresentedOpportunity",
+    "affirmed"
+   ],
+   [
+    "S013",
+    "MostRecent",
+    "expectsSentence",
+    "SE_Probation",
+    "affirmed"
+   ],
+   [
+    "S013",
+    "MostRecent",
+    "seeksCue",
+    "C_AffluentArea",
+    "affirmed"
+   ],
+   [
+    "S014",
+    "Typical",
+    "hasMotivation",
+    "M_Instrumental",
+    "affirmed"
+   ],
+   [
+    "S015",
+    "First",
+    "hasMotivation",
+    "M_SubstanceInfluence",
+    "affirmed"
+   ],
+   [
+    "S015",
+    "MostRecent",
+    "perceivesRisk",
+    "R_SomeChance",
+    "affirmed"
+   ],
+   [
+    "S015",
+    "MostRecent",
+    "seeksCue",
+    "C_OccupantsAway",
+    "affirmed"
+   ],
+   [
+    "S015",
+    "MostRecent",
+    "usesEntryMethod",
+    "E_BrokenWindow",
+    "affirmed"
+   ],
+   [
+    "S016",
+    "MostRecent",
+    "seeksCue",
+    "C_OccupantsAway",
+    "affirmed"
+   ],
+   [
+    "S016",
+    "Typical",
+    "seeksCue",
+    "C_AffluentArea",
+    "affirmed"
+   ],
+   [
+    "S017",
+    "MostRecent",
+    "seeksCue",
+    "C_Cover",
+    "affirmed"
+   ],
+   [
+    "S018",
+    "First",
+    "hasMotivation",
+    "M_PeerInfluence",
+    "affirmed"
+   ],
+   [
+    "S018",
+    "MostRecent",
+    "expectsSentence",
+    "SE_Probation",
+    "affirmed"
+   ],
+   [
+    "S020",
+    "MostRecent",
+    "performsSurveillance",
+    "S_InsiderInformation",
+    "affirmed"
+   ],
+   [
+    "S020",
+    "MostRecent",
+    "usesEntryMethod",
+    "E_Unlocked",
+    "affirmed"
+   ]
+  ],
+  "fp_in_planted_distractor_cases": 3,
+  "fn_breakdown": {
+   "no_lexicon_pattern_matches_in_that_frame": 35,
+   "pattern_matches_but_not_extracted": 0,
+   "examples_of_latter": []
+  },
+  "demographics": {
+   "extracted": 140,
+   "expected": 140,
+   "correct": 140
+  }
+ },
+ "provenance": {
+  "facts_in_graph": 573,
+  "facts_missing_evidence_or_premise": 0,
+  "facts_missing_evidence_type": 0,
+  "evidence_spans_found_in_cited_segment": 531,
+  "evidence_spans_not_found": 0,
+  "duplicate_fact_keys": 0,
+  "conflicting_facts_withheld_from_direct_triples": 2,
+  "inferred_facts": 44,
+  "directly_stated_facts": 529,
+  "negated_facts": 15
+ },
+ "segments": {
+  "segments": 457,
+  "identical_to_source_line": 457
+ },
+ "coverage": {
+  "concepts_total": 61,
+  "concepts_observed_affirmed": 59,
+  "concepts_never_observed": [
+   "C_PolicePresence",
+   "M_PeerInfluence"
+  ],
+  "dimension_reporting_rate": {
+   "motivation": 0.7,
+   "approach": 0.85,
+   "surveillance": 0.65,
+   "cue_seek": 0.9,
+   "cue_avoid": 0.8,
+   "entry": 0.75,
+   "entry_point": 0.6,
+   "search": 1.0,
+   "item": 0.85,
+   "item_reason": 0.7,
+   "disposal": 1.0,
+   "risk_level": 0.65,
+   "worry": 0.9,
+   "sentence": 0.55,
+   "knowledge": 0.9,
+   "deterrent": 0.25,
+   "substance": 0.9,
+   "co_offending": 0.65
+  },
+  "section_coverage": {
+   "B Motivation": 0.7,
+   "C Target selection": 0.95,
+   "D Preparation & surveillance": 0.95,
+   "E Entry method": 0.9,
+   "F Search behaviour": 1.0,
+   "G Stolen property": 0.9,
+   "H Disposal": 1.0,
+   "I Risk & deterrence": 1.0,
+   "Substance involvement (A)": 0.9,
+   "Co-offending (A)": 0.65
+  },
+  "mean_dimensions_reported_per_offender": 13.6,
+  "min_dimensions_reported": 11,
+  "demographic_completeness": {
+   "ageAtFirstBurglary": 1.0,
+   "ageAtInterview": 1.0,
+   "burglaryArrestCount": 1.0,
+   "employmentStatus": 1.0,
+   "hasDependentChildren": 1.0,
+   "maritalStatus": 1.0,
+   "sex": 1.0
+  }
+ },
+ "patterns": {
+  "grouping_accepted": false,
+  "best_silhouette": 0.194,
+  "silhouette_scan": [
+   {
+    "k": 2,
+    "silhouette": 0.194,
+    "sizes": [
+     13,
+     7
+    ]
+   },
+   {
+    "k": 3,
+    "silhouette": 0.186,
+    "sizes": [
+     7,
+     7,
+     6
+    ]
+   },
+   {
+    "k": 4,
+    "silhouette": 0.175,
+    "sizes": [
+     7,
+     7,
+     4,
+     2
+    ]
+   },
+   {
+    "k": 5,
+    "silhouette": 0.156,
+    "sizes": [
+     7,
+     5,
+     4,
+     2,
+     2
+    ]
+   }
+  ],
+  "stability": {
+   "mean_ari_dimension_resampling": 0.821,
+   "ari_average_vs_complete": 0.211
+  },
+  "undefined_pairs": 0,
+  "ari_vs_hidden_bundles": 0.586
+ },
+ "lownoise_patterns": {
+  "grouping_accepted": true,
+  "best_silhouette": 0.355,
+  "silhouette_scan": [
+   {
+    "k": 2,
+    "silhouette": 0.308,
+    "sizes": [
+     14,
+     6
+    ]
+   },
+   {
+    "k": 3,
+    "silhouette": 0.355,
+    "sizes": [
+     9,
+     6,
+     5
+    ]
+   },
+   {
+    "k": 4,
+    "silhouette": 0.323,
+    "sizes": [
+     9,
+     6,
+     3,
+     2
+    ]
+   },
+   {
+    "k": 5,
+    "silhouette": 0.324,
+    "sizes": [
+     9,
+     6,
+     2,
+     2,
+     1
+    ]
+   }
+  ],
+  "stability": {
+   "mean_ari_dimension_resampling": 0.957,
+   "ari_average_vs_complete": 1.0
+  },
+  "undefined_pairs": 0,
+  "ari_vs_hidden_bundles": 1.0,
+  "chosen_k": 3
+ },
+ "lownoise_extraction": {
+  "overall": {
+   "precision": 0.988,
+   "recall": 0.908,
+   "f1": 0.946,
+   "tp": 396,
+   "fp": 5,
+   "fn": 40
+  },
+  "by_property": {
+   "avoidsCue": {
+    "precision": 1.0,
+    "recall": 0.967,
+    "f1": 0.983,
+    "tp": 29,
+    "fp": 0,
+    "fn": 1
+   },
+   "disposesVia": {
+    "precision": 0.96,
+    "recall": 1.0,
+    "f1": 0.98,
+    "tp": 24,
+    "fp": 1,
+    "fn": 0
+   },
+   "exhibitsSearchBehaviour": {
+    "precision": 1.0,
+    "recall": 0.84,
+    "f1": 0.913,
+    "tp": 21,
+    "fp": 0,
+    "fn": 4
+   },
+   "expectsSentence": {
+    "precision": 1.0,
+    "recall": 0.688,
+    "f1": 0.815,
+    "tp": 11,
+    "fp": 0,
+    "fn": 5
+   },
+   "expressesWorry": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "tp": 17,
+    "fp": 0,
+    "fn": 0
+   },
+   "fencePercentOfValue": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "tp": 3,
+    "fp": 0,
+    "fn": 0
+   },
+   "followsApproach": {
+    "precision": 1.0,
+    "recall": 0.789,
+    "f1": 0.882,
+    "tp": 15,
+    "fp": 0,
+    "fn": 4
+   },
+   "hasMotivation": {
+    "precision": 1.0,
+    "recall": 0.821,
+    "f1": 0.901,
+    "tp": 32,
+    "fp": 0,
+    "fn": 7
+   },
+   "isDeterredBy": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "tp": 6,
+    "fp": 0,
+    "fn": 0
+   },
+   "knowsRiskThrough": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "tp": 16,
+    "fp": 0,
+    "fn": 0
+   },
+   "perceivesRisk": {
+    "precision": 1.0,
+    "recall": 0.9,
+    "f1": 0.947,
+    "tp": 18,
+    "fp": 0,
+    "fn": 2
+   },
+   "performsSurveillance": {
+    "precision": 1.0,
+    "recall": 0.933,
+    "f1": 0.966,
+    "tp": 14,
+    "fp": 0,
+    "fn": 1
+   },
+   "reportedAsTypical": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "tp": 19,
+    "fp": 0,
+    "fn": 0
+   },
+   "seeksCue": {
+    "precision": 1.0,
+    "recall": 0.707,
+    "f1": 0.829,
+    "tp": 29,
+    "fp": 0,
+    "fn": 12
+   },
+   "seeksItem": {
+    "precision": 0.909,
+    "recall": 1.0,
+    "f1": 0.952,
+    "tp": 20,
+    "fp": 2,
+    "fn": 0
+   },
+   "selectsItemBecause": {
+    "precision": 1.0,
+    "recall": 0.95,
+    "f1": 0.974,
+    "tp": 19,
+    "fp": 0,
+    "fn": 1
+   },
+   "statesAbsenceOf": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "tp": 11,
+    "fp": 0,
+    "fn": 0
+   },
+   "stealsItem": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "tp": 12,
+    "fp": 0,
+    "fn": 0
+   },
+   "timeInsideMinutes": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "tp": 11,
+    "fp": 0,
+    "fn": 0
+   },
+   "usesEntryMethod": {
+    "precision": 0.938,
+    "recall": 0.833,
+    "f1": 0.882,
+    "tp": 15,
+    "fp": 1,
+    "fn": 3
+   },
+   "usesEntryPoint": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "tp": 9,
+    "fp": 0,
+    "fn": 0
+   },
+   "usesSubstance": {
+    "precision": 0.933,
+    "recall": 1.0,
+    "f1": 0.966,
+    "tp": 14,
+    "fp": 1,
+    "fn": 0
+   },
+   "worksWith": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "tp": 31,
+    "fp": 0,
+    "fn": 0
+   }
+  },
+  "tagged_cases": {
+   "precision": 0.992,
+   "recall": 0.908,
+   "f1": 0.948,
+   "cases": 19
+  },
+  "untagged_case_only": {
+   "precision": 0.913,
+   "recall": 0.913,
+   "f1": 0.913,
+   "cases": 1
+  },
+  "false_positives": [
+   [
+    "S003",
+    "Offender",
+    "usesSubstance",
+    "SU_Drugs",
+    "affirmed"
+   ],
+   [
+    "S008",
+    "MostRecent",
+    "usesEntryMethod",
+    "E_BrokenWindow",
+    "affirmed"
+   ],
+   [
+    "S013",
+    "Typical",
+    "disposesVia",
+    "D_Fence",
+    "affirmed"
+   ],
+   [
+    "S014",
+    "Typical",
+    "seeksItem",
+    "I_Cash",
+    "affirmed"
+   ],
+   [
+    "S014",
+    "Typical",
+    "seeksItem",
+    "I_Jewelry",
+    "affirmed"
+   ]
+  ],
+  "false_negatives": [
+   [
+    "S001",
+    "MostRecent",
+    "expectsSentence",
+    "SE_Probation",
+    "affirmed"
+   ],
+   [
+    "S001",
+    "MostRecent",
+    "followsApproach",
+    "A_Opportunistic",
+    "affirmed"
+   ],
+   [
+    "S001",
+    "Typical",
+    "seeksCue",
+    "C_AffluentArea",
+    "affirmed"
+   ],
+   [
+    "S002",
+    "MostRecent",
+    "seeksCue",
+    "C_OccupantsAway",
+    "affirmed"
+   ],
+   [
+    "S002",
+    "MostRecent",
+    "usesEntryMethod",
+    "E_Unlocked",
+    "affirmed"
+   ],
+   [
+    "S003",
+    "MostRecent",
+    "followsApproach",
+    "A_Planned",
+    "affirmed"
+   ],
+   [
+    "S003",
+    "MostRecent",
+    "selectsItemBecause",
+    "IR_Portable",
+    "affirmed"
+   ],
+   [
+    "S003",
+    "Typical",
+    "seeksCue",
+    "C_Cover",
+    "affirmed"
+   ],
+   [
+    "S004",
+    "MostRecent",
+    "followsApproach",
+    "A_Planned",
+    "affirmed"
+   ],
+   [
+    "S004",
+    "MostRecent",
+    "perceivesRisk",
+    "R_CertainCapture",
+    "affirmed"
+   ],
+   [
+    "S004",
+    "Typical",
+    "seeksCue",
+    "C_OccupantsAway",
+    "affirmed"
+   ],
+   [
+    "S005",
+    "MostRecent",
+    "exhibitsSearchBehaviour",
+    "SB_QuickInOut",
+    "affirmed"
+   ],
+   [
+    "S006",
+    "MostRecent",
+    "expectsSentence",
+    "SE_Probation",
+    "affirmed"
+   ],
+   [
+    "S006",
+    "Typical",
+    "avoidsCue",
+    "C_PolicePresence",
+    "affirmed"
+   ],
+   [
+    "S007",
+    "MostRecent",
+    "followsApproach",
+    "A_Planned",
+    "affirmed"
+   ],
+   [
+    "S007",
+    "MostRecent",
+    "performsSurveillance",
+    "S_InsiderInformation",
+    "affirmed"
+   ],
+   [
+    "S007",
+    "Typical",
+    "seeksCue",
+    "C_Cover",
+    "affirmed"
+   ],
+   [
+    "S007",
+    "Typical",
+    "seeksCue",
+    "C_OccupantsAway",
+    "affirmed"
+   ],
+   [
+    "S011",
+    "MostRecent",
+    "expectsSentence",
+    "SE_Probation",
+    "affirmed"
+   ],
+   [
+    "S011",
+    "MostRecent",
+    "hasMotivation",
+    "M_Instrumental",
+    "affirmed"
+   ],
+   [
+    "S012",
+    "MostRecent",
+    "exhibitsSearchBehaviour",
+    "SB_QuickInOut",
+    "affirmed"
+   ],
+   [
+    "S012",
+    "MostRecent",
+    "expectsSentence",
+    "SE_Probation",
+    "affirmed"
+   ],
+   [
+    "S013",
+    "MostRecent",
+    "hasMotivation",
+    "M_PeerInfluence",
+    "affirmed"
+   ],
+   [
+    "S013",
+    "MostRecent",
+    "seeksCue",
+    "C_AffluentArea",
+    "affirmed"
+   ],
+   [
+    "S013",
+    "MostRecent",
+    "usesEntryMethod",
+    "E_Unlocked",
+    "affirmed"
+   ],
+   [
+    "S013",
+    "Typical",
+    "seeksCue",
+    "C_AffluentArea",
+    "affirmed"
+   ],
+   [
+    "S014",
+    "Typical",
+    "exhibitsSearchBehaviour",
+    "SB_QuickInOut",
+    "affirmed"
+   ],
+   [
+    "S014",
+    "Typical",
+    "seeksCue",
+    "C_OccupantsAway",
+    "affirmed"
+   ],
+   [
+    "S016",
+    "MostRecent",
+    "expectsSentence",
+    "SE_Probation",
+    "affirmed"
+   ],
+   [
+    "S017",
+    "First",
+    "hasMotivation",
+    "M_Instrumental",
+    "affirmed"
+   ],
+   [
+    "S017",
+    "MostRecent",
+    "seeksCue",
+    "C_Cover",
+    "affirmed"
+   ],
+   [
+    "S018",
+    "First",
+    "hasMotivation",
+    "M_Instrumental",
+    "affirmed"
+   ],
+   [
+    "S018",
+    "MostRecent",
+    "exhibitsSearchBehaviour",
+    "SB_QuickInOut",
+    "affirmed"
+   ],
+   [
+    "S018",
+    "MostRecent",
+    "hasMotivation",
+    "M_Instrumental",
+    "affirmed"
+   ],
+   [
+    "S018",
+    "MostRecent",
+    "perceivesRisk",
+    "R_SomeChance",
+    "affirmed"
+   ],
+   [
+    "S018",
+    "MostRecent",
+    "seeksCue",
+    "C_OccupantsAway",
+    "affirmed"
+   ],
+   [
+    "S018",
+    "Typical",
+    "seeksCue",
+    "C_Cover",
+    "affirmed"
+   ],
+   [
+    "S019",
+    "MostRecent",
+    "hasMotivation",
+    "M_Expressive",
+    "affirmed"
+   ],
+   [
+    "S020",
+    "First",
+    "hasMotivation",
+    "M_Instrumental",
+    "affirmed"
+   ],
+   [
+    "S020",
+    "MostRecent",
+    "usesEntryMethod",
+    "E_Unlocked",
+    "affirmed"
+   ]
+  ],
+  "fp_in_planted_distractor_cases": 3,
+  "fn_breakdown": {
+   "no_lexicon_pattern_matches_in_that_frame": 40,
+   "pattern_matches_but_not_extracted": 0,
+   "examples_of_latter": []
+  },
+  "demographics": {
+   "extracted": 140,
+   "expected": 140,
+   "correct": 140
+  }
+ }
+}

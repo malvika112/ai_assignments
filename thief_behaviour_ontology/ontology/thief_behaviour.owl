@@ -1,0 +1,1334 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dct="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:tb="https://example.org/thief-behaviour/ontology#"
+>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#usesSubstance">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">uses substance</rdfs:label>
+    <rdfs:domain rdf:resource="https://example.org/thief-behaviour/ontology#Offender"/>
+    <rdfs:range rdf:resource="https://example.org/thief-behaviour/ontology#SubstanceUse"/>
+    <rdfs:subPropertyOf rdf:resource="https://example.org/thief-behaviour/ontology#hasBehaviourConcept"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#hasEvidence">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">has evidence</rdfs:label>
+    <rdfs:domain rdf:resource="https://example.org/thief-behaviour/ontology#ExtractedFact"/>
+    <rdfs:range rdf:resource="https://example.org/thief-behaviour/ontology#Evidence"/>
+    <rdfs:subPropertyOf rdf:resource="https://example.org/thief-behaviour/ontology#hasProvenance"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#RiskMinimisation">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/thief-behaviour/ontology#TargetQuality"/>
+    <rdfs:label xml:lang="en">Risk minimisation (low risk)</rdfs:label>
+    <tb:guideReference>Q60-61, Q82-83 'low risk'</tb:guideReference>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#D_Fence">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/thief-behaviour/ontology#IntermediaryDisposal"/>
+    <rdfs:label xml:lang="en">Sells to a fence</rdfs:label>
+    <tb:guideReference>Q43 option 1; &lt;Dispose&gt;</tb:guideReference>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#ObserverCue">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Observer / police presence</rdfs:label>
+    <rdfs:comment xml:lang="en">Neighbours, passers-by, police or neighbourhood-watch presence.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://example.org/thief-behaviour/ontology#TargetCue"/>
+    <rdfs:subClassOf rdf:resource="https://example.org/thief-behaviour/ontology#DeterrentFactor"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#anonymisedId">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:label xml:lang="en">anonymised id</rdfs:label>
+    <rdfs:domain rdf:resource="https://example.org/thief-behaviour/ontology#Offender"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#CoOffendingArrangement">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Co-offending arrangement</rdfs:label>
+    <rdfs:comment xml:lang="en">Working alone or with others (guide Q55-57).</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://example.org/thief-behaviour/ontology#BehaviouralConcept"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#DisposalMethod">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Disposal method</rdfs:label>
+    <rdfs:comment xml:lang="en">What happens to stolen goods (guide Q43-45).</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://example.org/thief-behaviour/ontology#BehaviouralConcept"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#patternLabel">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:label xml:lang="en">pattern label</rdfs:label>
+    <rdfs:comment xml:lang="en">Neutral numbered label.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://example.org/thief-behaviour/ontology#BehaviouralPattern"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#reportedAsTypical">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:label xml:lang="en">reported as typical</rdfs:label>
+    <rdfs:comment xml:lang="en">Guide Part 4.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://example.org/thief-behaviour/ontology#Account"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#M_SubstanceInfluence">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/thief-behaviour/ontology#Motivation"/>
+    <rdfs:label xml:lang="en">Influence of alcohol / drugs</rdfs:label>
+    <tb:guideReference>Q58 option 5</tb:guideReference>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#statesAbsenceOf">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">states absence of</rdfs:label>
+    <rdfs:comment xml:lang="en">The interviewee EXPLICITLY denied this concept. Missing information is never encoded with this property.</rdfs:comment>
+    <rdfs:domain rdf:nodeID="Nb658b5776cb34cff8ddf70c15e2dad78"/>
+    <rdfs:range rdf:resource="https://example.org/thief-behaviour/ontology#BehaviouralConcept"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#D_Pawn">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/thief-behaviour/ontology#IntermediaryDisposal"/>
+    <rdfs:label xml:lang="en">Pawns goods</rdfs:label>
+    <tb:guideReference>Q43 option 3 'other'</tb:guideReference>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#fromInterview">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:label xml:lang="en">from interview</rdfs:label>
+    <rdfs:domain rdf:resource="https://example.org/thief-behaviour/ontology#SourceSegment"/>
+    <rdfs:range rdf:resource="https://example.org/thief-behaviour/ontology#InterviewSource"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#exhibitsSearchBehaviour">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">exhibits search behaviour</rdfs:label>
+    <rdfs:domain rdf:resource="https://example.org/thief-behaviour/ontology#Account"/>
+    <rdfs:range rdf:resource="https://example.org/thief-behaviour/ontology#SearchBehaviour"/>
+    <rdfs:subPropertyOf rdf:resource="https://example.org/thief-behaviour/ontology#hasBehaviourConcept"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#hasDistinguishingConcept">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">has distinguishing concept</rdfs:label>
+    <rdfs:domain rdf:resource="https://example.org/thief-behaviour/ontology#BehaviouralPattern"/>
+    <rdfs:range rdf:resource="https://example.org/thief-behaviour/ontology#BehaviouralConcept"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#commonDimensionCount">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:label xml:lang="en">common dimension count</rdfs:label>
+    <rdfs:domain rdf:resource="https://example.org/thief-behaviour/ontology#SimilarityAssessment"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#W_NotWorried">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/thief-behaviour/ontology#WorryState"/>
+    <rdfs:label xml:lang="en">Not worried</rdfs:label>
+    <tb:guideReference>Q67 option 2</tb:guideReference>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#C_Passersby">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/thief-behaviour/ontology#ObserverCue"/>
+    <rdfs:label xml:lang="en">Passers-by</rdfs:label>
+    <tb:guideReference>Q83 'passers-by'</tb:guideReference>
+    <tb:defaultRole>avoid</tb:defaultRole>
+    <tb:cueIndicatesQuality rdf:resource="https://example.org/thief-behaviour/ontology#RiskMinimisation"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#selectsItemBecause">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">selects item because</rdfs:label>
+    <rdfs:domain rdf:resource="https://example.org/thief-behaviour/ontology#Account"/>
+    <rdfs:range rdf:resource="https://example.org/thief-behaviour/ontology#ItemSelectionReason"/>
+    <rdfs:subPropertyOf rdf:resource="https://example.org/thief-behaviour/ontology#hasBehaviourConcept"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#ageAtFirstBurglary">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:label xml:lang="en">age at first burglary</rdfs:label>
+    <rdfs:comment xml:lang="en">Guide Q25.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://example.org/thief-behaviour/ontology#Offender"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#caseId">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:label xml:lang="en">case id</rdfs:label>
+    <rdfs:domain rdf:resource="https://example.org/thief-behaviour/ontology#SourceSegment"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#R_SomeChance">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/thief-behaviour/ontology#RiskPerceptionLevel"/>
+    <rdfs:label xml:lang="en">Some chance of capture</rdfs:label>
+    <tb:guideReference>Q65 option 2</tb:guideReference>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#followsApproach">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">follows approach</rdfs:label>
+    <rdfs:domain rdf:resource="https://example.org/thief-behaviour/ontology#Account"/>
+    <rdfs:range rdf:resource="https://example.org/thief-behaviour/ontology#OffenceApproach"/>
+    <rdfs:subPropertyOf rdf:resource="https://example.org/thief-behaviour/ontology#hasBehaviourConcept"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#ExtractedFact">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Extracted fact</rdfs:label>
+    <rdfs:comment xml:lang="en">Reified statement carrying provenance, evidence type, polarity and confidence.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#Statement"/>
+    <rdfs:subClassOf rdf:nodeID="Ncb75040b99714fd6ac44126cc53ee079"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#EntryPoint">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Entry point</rdfs:label>
+    <rdfs:comment xml:lang="en">Part of the dwelling used to enter.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://example.org/thief-behaviour/ontology#BehaviouralConcept"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#SB_BedroomFirst">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/thief-behaviour/ontology#SearchOrder"/>
+    <rdfs:label xml:lang="en">Bedroom searched first</rdfs:label>
+    <tb:guideReference>Q64; &lt;Probe&gt;</tb:guideReference>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#C_Deterioration">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/thief-behaviour/ontology#AreaCue"/>
+    <rdfs:label xml:lang="en">Deteriorated / vacant property</rdfs:label>
+    <tb:guideReference>Q81 'signs of deterioration'</tb:guideReference>
+    <tb:defaultRole>avoid</tb:defaultRole>
+    <tb:cueIndicatesQuality rdf:resource="https://example.org/thief-behaviour/ontology#RewardMaximisation"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#isSyntheticRecord">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:label xml:lang="en">is synthetic record</rdfs:label>
+    <rdfs:comment xml:lang="en">TRUE when the record is a fabricated test fixture.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://example.org/thief-behaviour/ontology#InterviewSource"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#SE_Probation">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/thief-behaviour/ontology#ExpectedSentence"/>
+    <rdfs:label xml:lang="en">Expected probation</rdfs:label>
+    <tb:guideReference>Q66 option 2</tb:guideReference>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#RetentionOfGoods">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Retention of goods</rdfs:label>
+    <rdfs:comment xml:lang="en">Goods kept or given away.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://example.org/thief-behaviour/ontology#DisposalMethod"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#isDeterredBy">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">is deterred by</rdfs:label>
+    <rdfs:comment xml:lang="en">Explicitly reported deterrent (e.g. fear of prison).</rdfs:comment>
+    <rdfs:domain rdf:resource="https://example.org/thief-behaviour/ontology#Account"/>
+    <rdfs:range rdf:resource="https://example.org/thief-behaviour/ontology#DeterrentFactor"/>
+    <rdfs:subPropertyOf rdf:resource="https://example.org/thief-behaviour/ontology#hasBehaviourConcept"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#D_TradeForDrugs">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/thief-behaviour/ontology#DirectDisposal"/>
+    <rdfs:label xml:lang="en">Trades goods for drugs</rdfs:label>
+    <tb:guideReference>Q43 option 3 'other'</tb:guideReference>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#SourceSegment">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Source segment</rdfs:label>
+    <rdfs:comment xml:lang="en">One response line (INT:) of a transcript, kept verbatim for traceability.</rdfs:comment>
+    <rdfs:subClassOf rdf:nodeID="Ne75fd45027234d67a9e46438e2afcdbc"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N362de5cac76d4221bbab6417c8bec23c">
+    <rdf:first rdf:resource="https://example.org/thief-behaviour/ontology#Offender"/>
+    <rdf:rest rdf:nodeID="Ncab6e52d9d874bc28f699650d3b874d9"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#usesEntryPoint">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">uses entry point</rdfs:label>
+    <rdfs:domain rdf:resource="https://example.org/thief-behaviour/ontology#Account"/>
+    <rdfs:range rdf:resource="https://example.org/thief-behaviour/ontology#EntryPoint"/>
+    <rdfs:subPropertyOf rdf:resource="https://example.org/thief-behaviour/ontology#hasBehaviourConcept"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#OffenceApproach">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Offence approach</rdfs:label>
+    <rdfs:comment xml:lang="en">What happened after the decision to offend (guide Q59).</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://example.org/thief-behaviour/ontology#BehaviouralConcept"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#cueIndicatesQuality">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">cue indicates quality</rdfs:label>
+    <rdfs:comment xml:lang="en">Schema-level mapping taken from how guide Q80-83 groups example cues under low risk / high reward / ease.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://example.org/thief-behaviour/ontology#TargetCue"/>
+    <rdfs:range rdf:resource="https://example.org/thief-behaviour/ontology#TargetQuality"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#EP_Front">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/thief-behaviour/ontology#EntryPoint"/>
+    <rdfs:label xml:lang="en">Front of dwelling</rdfs:label>
+    <tb:guideReference>Q63; &lt;Break&gt;</tb:guideReference>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#derivedFromFact">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">derived from fact</rdfs:label>
+    <rdfs:comment xml:lang="en">Inference premise.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://example.org/thief-behaviour/ontology#ExtractedFact"/>
+    <rdfs:range rdf:resource="https://example.org/thief-behaviour/ontology#ExtractedFact"/>
+    <rdfs:subPropertyOf rdf:resource="https://example.org/thief-behaviour/ontology#hasProvenance"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#InterviewSource">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Interview source</rdfs:label>
+    <rdfs:comment xml:lang="en">One interview transcript.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N1fc34d6cbb124aa3aff6033d1bcb3db2">
+    <rdf:first rdf:resource="https://example.org/thief-behaviour/ontology#Offender"/>
+    <rdf:rest rdf:nodeID="N1db67a8870644b6ba8b73c70ada98b09"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#M_Instrumental">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/thief-behaviour/ontology#Motivation"/>
+    <rdfs:label xml:lang="en">Instrumental / financial need</rdfs:label>
+    <tb:guideReference>Q58 option 1; &lt;Motive&gt;</tb:guideReference>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nc6bd9c844aba48b1b8304477feb072c4">
+    <rdf:first rdf:resource="https://example.org/thief-behaviour/ontology#WorryState"/>
+    <rdf:rest rdf:nodeID="Nd1602dc2f22f450e8615181d8efed2e6"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ne75fd45027234d67a9e46438e2afcdbc">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://example.org/thief-behaviour/ontology#fromInterview"/>
+    <owl:cardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:cardinality>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#SecurityMeasureCue">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Security measure</rdfs:label>
+    <rdfs:comment xml:lang="en">Physical security: dog, alarm, locks.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://example.org/thief-behaviour/ontology#TargetCue"/>
+    <rdfs:subClassOf rdf:resource="https://example.org/thief-behaviour/ontology#DeterrentFactor"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#C_OccupantsAway">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/thief-behaviour/ontology#OccupancyCue"/>
+    <rdfs:label xml:lang="en">Occupants away</rdfs:label>
+    <tb:guideReference>Q82 'signs that occupants are away'</tb:guideReference>
+    <tb:defaultRole>seek</tb:defaultRole>
+    <tb:cueIndicatesQuality rdf:resource="https://example.org/thief-behaviour/ontology#RiskMinimisation"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#guideReference">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+    <rdfs:comment>Interview-guide question or GOFER tag that supports this term.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#IR_Portable">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/thief-behaviour/ontology#ItemSelectionReason"/>
+    <rdfs:label xml:lang="en">Easy to carry</rdfs:label>
+    <tb:guideReference>Q42</tb:guideReference>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#expectsSentence">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">expects sentence</rdfs:label>
+    <rdfs:domain rdf:resource="https://example.org/thief-behaviour/ontology#Account"/>
+    <rdfs:range rdf:resource="https://example.org/thief-behaviour/ontology#ExpectedSentence"/>
+    <rdfs:subPropertyOf rdf:resource="https://example.org/thief-behaviour/ontology#hasBehaviourConcept"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N4abca8609f1e4e3ba762a862eaf329c0">
+    <rdf:first rdf:resource="https://example.org/thief-behaviour/ontology#Offender"/>
+    <rdf:rest rdf:nodeID="Nf05b34526fb34bfc83e8cc3666dffb59"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#C_Neighbours">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/thief-behaviour/ontology#ObserverCue"/>
+    <rdfs:label xml:lang="en">Neighbours present</rdfs:label>
+    <tb:guideReference>Q83 'presence of neighbors'</tb:guideReference>
+    <tb:defaultRole>avoid</tb:defaultRole>
+    <tb:cueIndicatesQuality rdf:resource="https://example.org/thief-behaviour/ontology#RiskMinimisation"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#seeksCue">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">seeks cue</rdfs:label>
+    <rdfs:comment xml:lang="en">Cue the interviewee looked for.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://example.org/thief-behaviour/ontology#Account"/>
+    <rdfs:range rdf:resource="https://example.org/thief-behaviour/ontology#TargetCue"/>
+    <rdfs:subPropertyOf rdf:resource="https://example.org/thief-behaviour/ontology#hasBehaviourConcept"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#SU_Drugs">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/thief-behaviour/ontology#SubstanceUse"/>
+    <rdfs:label xml:lang="en">Illegal drug use</rdfs:label>
+    <tb:guideReference>Q22/Q46; &lt;Drugs&gt;</tb:guideReference>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#M_PeerInfluence">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/thief-behaviour/ontology#Motivation"/>
+    <rdfs:label xml:lang="en">Influence of others</rdfs:label>
+    <tb:guideReference>Q58 option 3</tb:guideReference>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#emphasisesTargetQuality">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">emphasises target quality</rdfs:label>
+    <rdfs:comment xml:lang="en">INFERRED from cues via cueIndicatesQuality.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://example.org/thief-behaviour/ontology#Account"/>
+    <rdfs:range rdf:resource="https://example.org/thief-behaviour/ontology#TargetQuality"/>
+    <rdfs:subPropertyOf rdf:resource="https://example.org/thief-behaviour/ontology#hasBehaviourConcept"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#SB_ExtendedStay">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/thief-behaviour/ontology#TimeOnSite"/>
+    <rdfs:label xml:lang="en">Unnecessarily extended stay</rdfs:label>
+    <tb:guideReference>Q89 'staying inside too long'; &lt;Stupid&gt;</tb:guideReference>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#C_PolicePresence">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/thief-behaviour/ontology#ObserverCue"/>
+    <rdfs:label xml:lang="en">Police / neighbourhood-watch presence</rdfs:label>
+    <tb:guideReference>Q81 'neighborhood watch areas, police patrols'</tb:guideReference>
+    <tb:defaultRole>avoid</tb:defaultRole>
+    <tb:cueIndicatesQuality rdf:resource="https://example.org/thief-behaviour/ontology#RiskMinimisation"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#sharedConcept">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">shared concept</rdfs:label>
+    <rdfs:domain rdf:resource="https://example.org/thief-behaviour/ontology#SimilarityAssessment"/>
+    <rdfs:range rdf:resource="https://example.org/thief-behaviour/ontology#BehaviouralConcept"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#R_CertainCapture">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/thief-behaviour/ontology#RiskPerceptionLevel"/>
+    <rdfs:label xml:lang="en">Certain to be caught</rdfs:label>
+    <tb:guideReference>Q65 option 1</tb:guideReference>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#D_DirectSale">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/thief-behaviour/ontology#DirectDisposal"/>
+    <rdfs:label xml:lang="en">Sells directly</rdfs:label>
+    <tb:guideReference>Q43 option 2</tb:guideReference>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N51fa11b5936e4fc89a8f07faff6a7cb1">
+    <rdf:first rdf:resource="https://example.org/thief-behaviour/ontology#SurveillanceBehaviour"/>
+    <rdf:rest rdf:nodeID="N6f2c51e1d37349a6baefd5aa7d5da09c"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#RiskKnowledgeSource">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Source of risk knowledge</rdfs:label>
+    <rdfs:comment xml:lang="en">Guide Q86 (&lt;Aware&gt;).</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://example.org/thief-behaviour/ontology#BehaviouralConcept"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nb658b5776cb34cff8ddf70c15e2dad78">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:unionOf rdf:nodeID="N4abca8609f1e4e3ba762a862eaf329c0"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#TargetQuality">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Target quality</rdfs:label>
+    <rdfs:comment xml:lang="en">Low risk / high reward / ease - the three framings used in the guide (Q60-61, Q80-83).</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://example.org/thief-behaviour/ontology#BehaviouralConcept"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#hasMotivation">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">has motivation</rdfs:label>
+    <rdfs:domain rdf:resource="https://example.org/thief-behaviour/ontology#Account"/>
+    <rdfs:range rdf:resource="https://example.org/thief-behaviour/ontology#Motivation"/>
+    <rdfs:subPropertyOf rdf:resource="https://example.org/thief-behaviour/ontology#hasBehaviourConcept"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#SubstanceUse">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Substance use</rdfs:label>
+    <rdfs:comment xml:lang="en">Drug or alcohol use (guide Q22-24, Q46-54).</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://example.org/thief-behaviour/ontology#BehaviouralConcept"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#I_Firearms">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/thief-behaviour/ontology#ItemCategory"/>
+    <rdfs:label xml:lang="en">Firearms</rdfs:label>
+    <tb:guideReference>Overview 'items sought'; Q41</tb:guideReference>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#I_Medication">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/thief-behaviour/ontology#ItemCategory"/>
+    <rdfs:label xml:lang="en">Medication</rdfs:label>
+    <tb:guideReference>Overview 'items sought'; Q41</tb:guideReference>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#contextTag">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:label xml:lang="en">context tag</rdfs:label>
+    <rdfs:comment xml:lang="en">GOFER tag in force for this segment, if any.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://example.org/thief-behaviour/ontology#SourceSegment"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#belongsToOffender">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:label xml:lang="en">belongs to offender</rdfs:label>
+    <rdfs:comment xml:lang="en">Inverse of hasAccount.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://example.org/thief-behaviour/ontology#Account"/>
+    <rdfs:range rdf:resource="https://example.org/thief-behaviour/ontology#Offender"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#C_Locks">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/thief-behaviour/ontology#SecurityMeasureCue"/>
+    <rdfs:label xml:lang="en">Locks / storm windows</rdfs:label>
+    <tb:guideReference>Q83 'window/door locks, storm windows'</tb:guideReference>
+    <tb:defaultRole>avoid</tb:defaultRole>
+    <tb:cueIndicatesQuality rdf:resource="https://example.org/thief-behaviour/ontology#EaseOfAccess"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#BehaviouralPattern">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Behavioural pattern</rdfs:label>
+    <rdfs:comment xml:lang="en">A data-derived group of behaviourally similar interviewees. Numbered, never given a personality label.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#knowsRiskThrough">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">knows risk through</rdfs:label>
+    <rdfs:domain rdf:resource="https://example.org/thief-behaviour/ontology#Account"/>
+    <rdfs:range rdf:resource="https://example.org/thief-behaviour/ontology#RiskKnowledgeSource"/>
+    <rdfs:subPropertyOf rdf:resource="https://example.org/thief-behaviour/ontology#hasBehaviourConcept"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nbe36f455f98e4aba8622376861db3201">
+    <rdf:first rdf:resource="https://example.org/thief-behaviour/ontology#UnforcedEntry"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#C_AffluentArea">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/thief-behaviour/ontology#AreaCue"/>
+    <rdfs:label xml:lang="en">Affluent area</rdfs:label>
+    <tb:guideReference>Q80 'signs of gentrification'</tb:guideReference>
+    <tb:defaultRole>seek</tb:defaultRole>
+    <tb:cueIndicatesQuality rdf:resource="https://example.org/thief-behaviour/ontology#RewardMaximisation"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#stealsItem">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">steals item</rdfs:label>
+    <rdfs:comment xml:lang="en">Item reported as actually taken.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://example.org/thief-behaviour/ontology#Account"/>
+    <rdfs:range rdf:resource="https://example.org/thief-behaviour/ontology#ItemCategory"/>
+    <rdfs:subPropertyOf rdf:resource="https://example.org/thief-behaviour/ontology#hasBehaviourConcept"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#UnforcedEntry">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Unforced entry</rdfs:label>
+    <rdfs:comment xml:lang="en">Entry through an unlocked or open point.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://example.org/thief-behaviour/ontology#EntryMethod"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#EntryMethod">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Entry method</rdfs:label>
+    <rdfs:comment xml:lang="en">How the interviewee gained entry (guide Q63).</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://example.org/thief-behaviour/ontology#BehaviouralConcept"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#hasProvenance">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">has provenance</rdfs:label>
+    <rdfs:comment xml:lang="en">Super-property of hasEvidence and derivedFromFact.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://example.org/thief-behaviour/ontology#ExtractedFact"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#precedingQuestion">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:label xml:lang="en">preceding question</rdfs:label>
+    <rdfs:domain rdf:resource="https://example.org/thief-behaviour/ontology#SourceSegment"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#matchedText">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:label xml:lang="en">matched text</rdfs:label>
+    <rdfs:comment xml:lang="en">Exact span that triggered the extraction.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://example.org/thief-behaviour/ontology#Evidence"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#SearchBehaviour">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Search behaviour</rdfs:label>
+    <rdfs:comment xml:lang="en">What the interviewee did after entering (guide Q64; GOFER &lt;Probe&gt;, &lt;Stupid&gt;).</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://example.org/thief-behaviour/ontology#BehaviouralConcept"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#similarityScore">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:label xml:lang="en">similarity score</rdfs:label>
+    <rdfs:comment xml:lang="en">Jaccard similarity over commonly observed dimensions.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://example.org/thief-behaviour/ontology#SimilarityAssessment"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#E_Unlocked">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/thief-behaviour/ontology#UnforcedEntry"/>
+    <rdfs:label xml:lang="en">Entered through unlocked / open point</rdfs:label>
+    <tb:guideReference>Q63; &lt;Break&gt;</tb:guideReference>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N43983f48e762455186a7e5f967668c7d">
+    <rdf:first rdf:resource="https://example.org/thief-behaviour/ontology#InterviewSource"/>
+    <rdf:rest rdf:nodeID="N61e95428cfcc46a39cb9dfe69f291c52"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#E_BrokenWindow">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/thief-behaviour/ontology#ForcedEntry"/>
+    <rdfs:label xml:lang="en">Broke a window</rdfs:label>
+    <tb:guideReference>Q63; &lt;Break&gt;</tb:guideReference>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#I_Jewelry">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/thief-behaviour/ontology#ItemCategory"/>
+    <rdfs:label xml:lang="en">Jewelry</rdfs:label>
+    <tb:guideReference>Overview 'items sought'; Q41</tb:guideReference>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#DeterrentFactor">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Deterrent factor</rdfs:label>
+    <rdfs:comment xml:lang="en">Anything the interviewee reports as discouraging or preventing a burglary.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://example.org/thief-behaviour/ontology#BehaviouralConcept"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#C_Cover">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/thief-behaviour/ontology#ConcealmentCue"/>
+    <rdfs:label xml:lang="en">Cover / concealment</rdfs:label>
+    <tb:guideReference>Q82 'cover'; Q83 'overlooked at back or side'</tb:guideReference>
+    <tb:defaultRole>seek</tb:defaultRole>
+    <tb:cueIndicatesQuality rdf:resource="https://example.org/thief-behaviour/ontology#RiskMinimisation"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#M_PresentedOpportunity">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/thief-behaviour/ontology#Motivation"/>
+    <rdfs:label xml:lang="en">Presented opportunity</rdfs:label>
+    <tb:guideReference>Q58 option 4</tb:guideReference>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#C_Alarm">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/thief-behaviour/ontology#SecurityMeasureCue"/>
+    <rdfs:label xml:lang="en">Alarm present</rdfs:label>
+    <tb:guideReference>Q83 'presence of an alarm'</tb:guideReference>
+    <tb:defaultRole>avoid</tb:defaultRole>
+    <tb:cueIndicatesQuality rdf:resource="https://example.org/thief-behaviour/ontology#RiskMinimisation"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#sex">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:label xml:lang="en">sex</rdfs:label>
+    <rdfs:domain rdf:resource="https://example.org/thief-behaviour/ontology#Offender"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N6f2c51e1d37349a6baefd5aa7d5da09c">
+    <rdf:first rdf:resource="https://example.org/thief-behaviour/ontology#TargetQuality"/>
+    <rdf:rest rdf:nodeID="Naa20c0fb89f540e1a53721aba61ad730"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#ItemSelectionReason">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Item selection reason</rdfs:label>
+    <rdfs:comment xml:lang="en">Why particular items are chosen (guide Q42).</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://example.org/thief-behaviour/ontology#BehaviouralConcept"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#C_SignsOfOccupancy">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/thief-behaviour/ontology#OccupancyCue"/>
+    <rdfs:label xml:lang="en">Signs of occupancy</rdfs:label>
+    <tb:guideReference>Q83 'signs of occupancy'</tb:guideReference>
+    <tb:defaultRole>avoid</tb:defaultRole>
+    <tb:cueIndicatesQuality rdf:resource="https://example.org/thief-behaviour/ontology#RiskMinimisation"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#burglaryArrestCount">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:label xml:lang="en">burglary arrest count</rdfs:label>
+    <rdfs:comment xml:lang="en">Guide Q10-11.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://example.org/thief-behaviour/ontology#Offender"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nfaeabc2b402344438830377191fd6efd">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://example.org/thief-behaviour/ontology#derivedFromSegment"/>
+    <owl:cardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:cardinality>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#polarity">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:label xml:lang="en">polarity</rdfs:label>
+    <rdfs:comment xml:lang="en">'affirmed' or 'negated' (explicit denial).</rdfs:comment>
+    <rdfs:domain rdf:resource="https://example.org/thief-behaviour/ontology#ExtractedFact"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#S_CheckedOccupancy">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/thief-behaviour/ontology#SurveillanceBehaviour"/>
+    <rdfs:label xml:lang="en">Checked whether anyone was home</rdfs:label>
+    <tb:guideReference>Q61; &lt;Target&gt;</tb:guideReference>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nd19383a529084d89b54d6722f9a90720">
+    <rdf:first rdf:resource="https://example.org/thief-behaviour/ontology#ForcedEntry"/>
+    <rdf:rest rdf:nodeID="Nbe36f455f98e4aba8622376861db3201"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nf2fb133041694ad991f7e8fbd2ff9e02">
+    <rdf:first rdf:resource="https://example.org/thief-behaviour/ontology#RiskPerceptionLevel"/>
+    <rdf:rest rdf:nodeID="Nc6bd9c844aba48b1b8304477feb072c4"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N4c6a14ae183649e8ae0e5fa2a9895259">
+    <rdf:first rdf:resource="https://example.org/thief-behaviour/ontology#CoOffendingArrangement"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#SU_Alcohol">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/thief-behaviour/ontology#SubstanceUse"/>
+    <rdfs:label xml:lang="en">Alcohol use</rdfs:label>
+    <tb:guideReference>Q52; &lt;Drink&gt;</tb:guideReference>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nf05b34526fb34bfc83e8cc3666dffb59">
+    <rdf:first rdf:resource="https://example.org/thief-behaviour/ontology#Account"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#TimeOnSite">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Time on site</rdfs:label>
+    <rdfs:comment xml:lang="en">Qualitative description of time spent inside.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://example.org/thief-behaviour/ontology#SearchBehaviour"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nd1602dc2f22f450e8615181d8efed2e6">
+    <rdf:first rdf:resource="https://example.org/thief-behaviour/ontology#ExpectedSentence"/>
+    <rdf:rest rdf:nodeID="Na787741173d347888f2a748cba3286f7"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#A_Planned">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/thief-behaviour/ontology#OffenceApproach"/>
+    <rdfs:label xml:lang="en">Planned offence</rdfs:label>
+    <tb:guideReference>Q59 option 3</tb:guideReference>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#memberCount">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:label xml:lang="en">member count</rdfs:label>
+    <rdfs:domain rdf:resource="https://example.org/thief-behaviour/ontology#BehaviouralPattern"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#factStatus">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:label xml:lang="en">fact status</rdfs:label>
+    <rdfs:comment xml:lang="en">'conflicting' when affirmed and negated statements co-occur.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://example.org/thief-behaviour/ontology#ExtractedFact"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#SearchOrder">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Search order</rdfs:label>
+    <rdfs:comment xml:lang="en">Where the search started.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://example.org/thief-behaviour/ontology#SearchBehaviour"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#FirstBurglaryAccount">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">First-burglary account</rdfs:label>
+    <rdfs:comment xml:lang="en">Answers about the first residential burglary (guide Q26; GOFER tags numbered 1).</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://example.org/thief-behaviour/ontology#Account"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N1db67a8870644b6ba8b73c70ada98b09">
+    <rdf:first rdf:resource="https://example.org/thief-behaviour/ontology#Account"/>
+    <rdf:rest rdf:nodeID="N43983f48e762455186a7e5f967668c7d"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#E_ForcedDoor">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/thief-behaviour/ontology#ForcedEntry"/>
+    <rdfs:label xml:lang="en">Forced a door</rdfs:label>
+    <tb:guideReference>Q63; &lt;Break&gt;</tb:guideReference>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#WorryState">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Worry about capture</rdfs:label>
+    <rdfs:comment xml:lang="en">Guide Q67.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://example.org/thief-behaviour/ontology#BehaviouralConcept"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#Evidence">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Evidence</rdfs:label>
+    <rdfs:comment xml:lang="en">Link between an extracted fact and the exact text span in a source segment that supports it.</rdfs:comment>
+    <rdfs:subClassOf rdf:nodeID="Nfaeabc2b402344438830377191fd6efd"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#Account">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Account</rdfs:label>
+    <rdfs:comment xml:lang="en">A reference frame within one interview (first burglary, most recent burglary, typical approach). Behavioural facts attach to an Account so that the same person can answer differently for different frames.</rdfs:comment>
+    <rdfs:subClassOf rdf:nodeID="Naee789e7e2b9435fbd5ff89a2f3c0071"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#OccupancyCue">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Occupancy cue</rdfs:label>
+    <rdfs:comment xml:lang="en">Cue about whether occupants are present.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://example.org/thief-behaviour/ontology#TargetCue"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N15d2b60b08cc4fe49816f2c5e05b7025">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:unionOf rdf:nodeID="N362de5cac76d4221bbab6417c8bec23c"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#SurveillanceBehaviour">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Surveillance / preparation behaviour</rdfs:label>
+    <rdfs:comment xml:lang="en">Behaviour before the offence used to observe or learn about a target.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://example.org/thief-behaviour/ontology#BehaviouralConcept"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#Offender">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Offender</rdfs:label>
+    <rdfs:comment xml:lang="en">An interviewed residential burglar, identified only by an anonymised identifier.</rdfs:comment>
+    <rdfs:subClassOf rdf:nodeID="N5222aea402da4822b8983ed9c0b76045"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#lineNumber">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:label xml:lang="en">line number</rdfs:label>
+    <rdfs:domain rdf:resource="https://example.org/thief-behaviour/ontology#SourceSegment"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N5222aea402da4822b8983ed9c0b76045">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://example.org/thief-behaviour/ontology#anonymisedId"/>
+    <owl:cardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:cardinality>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#avoidsCue">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">avoids cue</rdfs:label>
+    <rdfs:comment xml:lang="en">Cue the interviewee avoided.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://example.org/thief-behaviour/ontology#Account"/>
+    <rdfs:range rdf:resource="https://example.org/thief-behaviour/ontology#TargetCue"/>
+    <rdfs:subPropertyOf rdf:resource="https://example.org/thief-behaviour/ontology#hasBehaviourConcept"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#I_Cash">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/thief-behaviour/ontology#ItemCategory"/>
+    <rdfs:label xml:lang="en">Cash</rdfs:label>
+    <tb:guideReference>Overview 'items sought'; Q41</tb:guideReference>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#derivedFromSegment">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:label xml:lang="en">derived from segment</rdfs:label>
+    <rdfs:domain rdf:resource="https://example.org/thief-behaviour/ontology#Evidence"/>
+    <rdfs:range rdf:resource="https://example.org/thief-behaviour/ontology#SourceSegment"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#A_Search">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/thief-behaviour/ontology#OffenceApproach"/>
+    <rdfs:label xml:lang="en">Search offence (located a target)</rdfs:label>
+    <tb:guideReference>Q59 option 2</tb:guideReference>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#perceivesRisk">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">perceives risk</rdfs:label>
+    <rdfs:domain rdf:resource="https://example.org/thief-behaviour/ontology#Account"/>
+    <rdfs:range rdf:resource="https://example.org/thief-behaviour/ontology#RiskPerceptionLevel"/>
+    <rdfs:subPropertyOf rdf:resource="https://example.org/thief-behaviour/ontology#hasBehaviourConcept"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#S_ObservedProperty">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/thief-behaviour/ontology#SurveillanceBehaviour"/>
+    <rdfs:label xml:lang="en">Observed the property</rdfs:label>
+    <tb:guideReference>Q59/Q61; &lt;Target&gt;</tb:guideReference>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#C_CloseToHome">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/thief-behaviour/ontology#AreaCue"/>
+    <rdfs:label xml:lang="en">Close to home</rdfs:label>
+    <tb:guideReference>Q60 'ease (e.g. close-by)'</tb:guideReference>
+    <tb:defaultRole>seek</tb:defaultRole>
+    <tb:cueIndicatesQuality rdf:resource="https://example.org/thief-behaviour/ontology#EaseOfAccess"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#CO_Alone">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/thief-behaviour/ontology#CoOffendingArrangement"/>
+    <rdfs:label xml:lang="en">Works alone</rdfs:label>
+    <tb:guideReference>Q55-56; &lt;Others&gt;</tb:guideReference>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#ConcealmentCue">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Concealment cue</rdfs:label>
+    <rdfs:comment xml:lang="en">Cue about cover / visibility.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://example.org/thief-behaviour/ontology#TargetCue"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#IR_HighValue">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/thief-behaviour/ontology#ItemSelectionReason"/>
+    <rdfs:label xml:lang="en">High value</rdfs:label>
+    <tb:guideReference>Q42</tb:guideReference>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#IntermediaryDisposal">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Disposal via intermediary</rdfs:label>
+    <rdfs:comment xml:lang="en">Fence or pawn.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://example.org/thief-behaviour/ontology#DisposalMethod"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#extractionMethod">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:label xml:lang="en">extraction method</rdfs:label>
+    <rdfs:domain rdf:resource="https://example.org/thief-behaviour/ontology#ExtractedFact"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#M_Expressive">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/thief-behaviour/ontology#Motivation"/>
+    <rdfs:label xml:lang="en">Expressive (excitement)</rdfs:label>
+    <tb:guideReference>Q58 option 2; Q90</tb:guideReference>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N5c11fba9574643a699883b235807b390">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+    <owl:members rdf:nodeID="N1fc34d6cbb124aa3aff6033d1bcb3db2"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#K_Media">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/thief-behaviour/ontology#RiskKnowledgeSource"/>
+    <rdfs:label xml:lang="en">Media reports</rdfs:label>
+    <tb:guideReference>Q86 option 3</tb:guideReference>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#ExpectedSentence">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Expected sentence</rdfs:label>
+    <rdfs:comment xml:lang="en">Guide Q66.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://example.org/thief-behaviour/ontology#BehaviouralConcept"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <dct:title xml:lang="en">Residential Burglar Behaviour Ontology</dct:title>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+    <rdfs:comment xml:lang="en">Domain ontology for representing residential burglars' reported behaviour (motivation, target selection, preparation, entry, search, stolen property, disposal, risk and deterrence) and for explainable comparison of interviewees. Concepts are anchored to the interview guide and GOFER tags of ICPSR 6148 (Wright &amp; Decker, St. Louis 1989-90). Similarity between interviewees is NOT crime linkage. Namespace is a placeholder.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#DirectDisposal">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Direct disposal</rdfs:label>
+    <rdfs:comment xml:lang="en">Direct sale or trade.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://example.org/thief-behaviour/ontology#DisposalMethod"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N94a9e06b73c54ab98778ac2f6261632f">
+    <rdf:first rdf:resource="https://example.org/thief-behaviour/ontology#ItemSelectionReason"/>
+    <rdf:rest rdf:nodeID="N8f40d82a09694cd1b3cd6993cd1ee881"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#CO_WithOthers">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/thief-behaviour/ontology#CoOffendingArrangement"/>
+    <rdfs:label xml:lang="en">Works with others</rdfs:label>
+    <tb:guideReference>Q55-57; &lt;Others&gt;; &lt;Group&gt;</tb:guideReference>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#I_Electronics">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/thief-behaviour/ontology#ItemCategory"/>
+    <rdfs:label xml:lang="en">Electronics</rdfs:label>
+    <tb:guideReference>Overview 'items sought'; Q41</tb:guideReference>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#R_DidNotThink">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/thief-behaviour/ontology#RiskPerceptionLevel"/>
+    <rdfs:label xml:lang="en">Did not think about it</rdfs:label>
+    <tb:guideReference>Q65 option 4</tb:guideReference>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Naa20c0fb89f540e1a53721aba61ad730">
+    <rdf:first rdf:resource="https://example.org/thief-behaviour/ontology#TargetCue"/>
+    <rdf:rest rdf:nodeID="Ne1a529e6c45e44eab78b8b40c4d175a3"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#segmentText">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:label xml:lang="en">segment text</rdfs:label>
+    <rdfs:comment xml:lang="en">Verbatim response text.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://example.org/thief-behaviour/ontology#SourceSegment"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#TargetCue">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Target or area cue</rdfs:label>
+    <rdfs:comment xml:lang="en">An observable characteristic of an area or residence that the offender seeks or avoids.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://example.org/thief-behaviour/ontology#BehaviouralConcept"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#A_Opportunistic">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/thief-behaviour/ontology#OffenceApproach"/>
+    <rdfs:label xml:lang="en">Opportunistic offence</rdfs:label>
+    <tb:guideReference>Q59 option 1; &lt;M.O.&gt;</tb:guideReference>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#hasAccount">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">has account</rdfs:label>
+    <rdfs:comment xml:lang="en">Links an offender to a reference frame.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://example.org/thief-behaviour/ontology#Offender"/>
+    <rdfs:range rdf:resource="https://example.org/thief-behaviour/ontology#Account"/>
+    <owl:inverseOf rdf:resource="https://example.org/thief-behaviour/ontology#belongsToOffender"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#C_Dog">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/thief-behaviour/ontology#SecurityMeasureCue"/>
+    <rdfs:label xml:lang="en">Dog present</rdfs:label>
+    <tb:guideReference>Q83 'presence of a dog'</tb:guideReference>
+    <tb:defaultRole>avoid</tb:defaultRole>
+    <tb:cueIndicatesQuality rdf:resource="https://example.org/thief-behaviour/ontology#RiskMinimisation"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N6176132e7f924b8eae457757500522be">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+    <owl:members rdf:nodeID="N0dd14ed4c3584afeabeb0879979c6e9f"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#ageAtInterview">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:label xml:lang="en">age at interview</rdfs:label>
+    <rdfs:domain rdf:resource="https://example.org/thief-behaviour/ontology#Offender"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#comparedOffender">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">compared offender</rdfs:label>
+    <rdfs:domain rdf:resource="https://example.org/thief-behaviour/ontology#SimilarityAssessment"/>
+    <rdfs:range rdf:resource="https://example.org/thief-behaviour/ontology#Offender"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nf8573c31526a43baaa38cedfab776524">
+    <rdf:first rdf:resource="https://example.org/thief-behaviour/ontology#SimilarityAssessment"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#extractionConfidence">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:label xml:lang="en">extraction confidence</rdfs:label>
+    <rdfs:comment xml:lang="en">Heuristic 0-1 score, not a calibrated probability.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://example.org/thief-behaviour/ontology#ExtractedFact"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#exhibitsBehaviourPattern">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">exhibits behaviour pattern</rdfs:label>
+    <rdfs:comment xml:lang="en">INFERRED by clustering.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://example.org/thief-behaviour/ontology#Offender"/>
+    <rdfs:range rdf:resource="https://example.org/thief-behaviour/ontology#BehaviouralPattern"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#performsSurveillance">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">performs surveillance</rdfs:label>
+    <rdfs:domain rdf:resource="https://example.org/thief-behaviour/ontology#Account"/>
+    <rdfs:range rdf:resource="https://example.org/thief-behaviour/ontology#SurveillanceBehaviour"/>
+    <rdfs:subPropertyOf rdf:resource="https://example.org/thief-behaviour/ontology#hasBehaviourConcept"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#IR_Resale">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/thief-behaviour/ontology#ItemSelectionReason"/>
+    <rdfs:label xml:lang="en">Easy to resell</rdfs:label>
+    <tb:guideReference>Q42</tb:guideReference>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#DET_ArrestFear">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/thief-behaviour/ontology#DeterrentFactor"/>
+    <rdfs:label xml:lang="en">Fear of arrest / prison</rdfs:label>
+    <tb:guideReference>Q67; Q94</tb:guideReference>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#ItemCategory">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Item category</rdfs:label>
+    <rdfs:comment xml:lang="en">Category of property sought or stolen.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://example.org/thief-behaviour/ontology#BehaviouralConcept"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#disposesVia">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">disposes via</rdfs:label>
+    <rdfs:domain rdf:resource="https://example.org/thief-behaviour/ontology#Account"/>
+    <rdfs:range rdf:resource="https://example.org/thief-behaviour/ontology#DisposalMethod"/>
+    <rdfs:subPropertyOf rdf:resource="https://example.org/thief-behaviour/ontology#hasBehaviourConcept"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#evidenceType">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:label xml:lang="en">evidence type</rdfs:label>
+    <rdfs:comment xml:lang="en">'directlyStated' or 'inferred'.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://example.org/thief-behaviour/ontology#ExtractedFact"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#fencePercentOfValue">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:label xml:lang="en">fence percent of value</rdfs:label>
+    <rdfs:comment xml:lang="en">Guide Q45.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://example.org/thief-behaviour/ontology#Account"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#frameBasis">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:label xml:lang="en">frame basis</rdfs:label>
+    <rdfs:comment xml:lang="en">How the Account frame was determined.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://example.org/thief-behaviour/ontology#ExtractedFact"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#maritalStatus">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:label xml:lang="en">marital status</rdfs:label>
+    <rdfs:domain rdf:resource="https://example.org/thief-behaviour/ontology#Offender"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#EaseOfAccess">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/thief-behaviour/ontology#TargetQuality"/>
+    <rdfs:label xml:lang="en">Ease of access (ease)</rdfs:label>
+    <tb:guideReference>Q60-61, Q82-83 'ease'</tb:guideReference>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Na313fd4560094c6baf5abbff5f4703d0">
+    <rdf:first rdf:resource="https://example.org/thief-behaviour/ontology#ExtractedFact"/>
+    <rdf:rest rdf:nodeID="N3e9d4681a55f4ee084ff516a1eb5d571"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#usesEntryMethod">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">uses entry method</rdfs:label>
+    <rdfs:domain rdf:resource="https://example.org/thief-behaviour/ontology#Account"/>
+    <rdfs:range rdf:resource="https://example.org/thief-behaviour/ontology#EntryMethod"/>
+    <rdfs:subPropertyOf rdf:resource="https://example.org/thief-behaviour/ontology#hasBehaviourConcept"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#SimilarityAssessment">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Similarity assessment</rdfs:label>
+    <rdfs:comment xml:lang="en">An explainable behavioural similarity between two interviewees. NOT evidence of co-offending or identity.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#AreaCue">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Area cue</rdfs:label>
+    <rdfs:comment xml:lang="en">Cue about the neighbourhood (affluence, proximity, deterioration).</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://example.org/thief-behaviour/ontology#TargetCue"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N3e9d4681a55f4ee084ff516a1eb5d571">
+    <rdf:first rdf:resource="https://example.org/thief-behaviour/ontology#BehaviouralConcept"/>
+    <rdf:rest rdf:nodeID="Ne971e76cfb9c4e4e85a43ae165b9efd7"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N3554d845ccbd47fd9051fcd9bef6e218">
+    <rdf:first rdf:resource="https://example.org/thief-behaviour/ontology#Motivation"/>
+    <rdf:rest rdf:nodeID="N4d99699267af4f41b29675e2b007026e"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#worksWith">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">works with</rdfs:label>
+    <rdfs:domain rdf:resource="https://example.org/thief-behaviour/ontology#Account"/>
+    <rdfs:range rdf:resource="https://example.org/thief-behaviour/ontology#CoOffendingArrangement"/>
+    <rdfs:subPropertyOf rdf:resource="https://example.org/thief-behaviour/ontology#hasBehaviourConcept"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ne971e76cfb9c4e4e85a43ae165b9efd7">
+    <rdf:first rdf:resource="https://example.org/thief-behaviour/ontology#BehaviouralPattern"/>
+    <rdf:rest rdf:nodeID="Nf8573c31526a43baaa38cedfab776524"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#K_OthersExperience">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/thief-behaviour/ontology#RiskKnowledgeSource"/>
+    <rdfs:label xml:lang="en">Experience of others</rdfs:label>
+    <tb:guideReference>Q86 option 2</tb:guideReference>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#SB_QuickInOut">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/thief-behaviour/ontology#TimeOnSite"/>
+    <rdfs:label xml:lang="en">Quick in-and-out</rdfs:label>
+    <tb:guideReference>Q64; Q89</tb:guideReference>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#timeInsideMinutes">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:label xml:lang="en">time inside (minutes)</rdfs:label>
+    <rdfs:domain rdf:resource="https://example.org/thief-behaviour/ontology#Account"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#hasBehaviourConcept">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">has behaviour concept</rdfs:label>
+    <rdfs:comment xml:lang="en">Super-property of the behavioural relations.</rdfs:comment>
+    <rdfs:domain rdf:nodeID="N15d2b60b08cc4fe49816f2c5e05b7025"/>
+    <rdfs:range rdf:resource="https://example.org/thief-behaviour/ontology#BehaviouralConcept"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#hasInterview">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">has interview</rdfs:label>
+    <rdfs:domain rdf:resource="https://example.org/thief-behaviour/ontology#Offender"/>
+    <rdfs:range rdf:resource="https://example.org/thief-behaviour/ontology#InterviewSource"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#RewardMaximisation">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/thief-behaviour/ontology#TargetQuality"/>
+    <rdfs:label xml:lang="en">Reward maximisation (high reward)</rdfs:label>
+    <tb:guideReference>Q60-61, Q82-83 'high reward'</tb:guideReference>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nc7521b376d504816837d969aac6dde3c">
+    <rdf:first rdf:resource="https://example.org/thief-behaviour/ontology#ItemCategory"/>
+    <rdf:rest rdf:nodeID="N94a9e06b73c54ab98778ac2f6261632f"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nf5c9cd1306174b00a956e14b6406d273">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+    <owl:members rdf:nodeID="Nd19383a529084d89b54d6722f9a90720"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#EP_RearOrSide">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/thief-behaviour/ontology#EntryPoint"/>
+    <rdfs:label xml:lang="en">Rear or side of dwelling</rdfs:label>
+    <tb:guideReference>Q63; &lt;Break&gt;</tb:guideReference>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N80cb3590940d4738828b59d4b2f476e2">
+    <rdf:first rdf:resource="https://example.org/thief-behaviour/ontology#SearchBehaviour"/>
+    <rdf:rest rdf:nodeID="Nc7521b376d504816837d969aac6dde3c"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#D_Keeps">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/thief-behaviour/ontology#RetentionOfGoods"/>
+    <rdfs:label xml:lang="en">Keeps or gives away goods</rdfs:label>
+    <tb:guideReference>Q43 option 3 'other'</tb:guideReference>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N8398adc257604ebeac87a6142cb1d116">
+    <rdf:first rdf:resource="https://example.org/thief-behaviour/ontology#SubstanceUse"/>
+    <rdf:rest rdf:nodeID="N4c6a14ae183649e8ae0e5fa2a9895259"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#TypicalApproachAccount">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Typical-approach account</rdfs:label>
+    <rdfs:comment xml:lang="en">Answers about the general / typical approach in the most recent period of offending (guide Parts 4-5).</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://example.org/thief-behaviour/ontology#Account"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#employmentStatus">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:label xml:lang="en">employment status</rdfs:label>
+    <rdfs:domain rdf:resource="https://example.org/thief-behaviour/ontology#Offender"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#basisNote">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:label xml:lang="en">basis note</rdfs:label>
+    <rdfs:domain rdf:resource="https://example.org/thief-behaviour/ontology#SimilarityAssessment"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#W_Worried">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/thief-behaviour/ontology#WorryState"/>
+    <rdfs:label xml:lang="en">Worried</rdfs:label>
+    <tb:guideReference>Q67 option 1</tb:guideReference>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#race">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:label xml:lang="en">race</rdfs:label>
+    <rdfs:comment xml:lang="en">Defined because the study recorded it; not populated in the synthetic fixture.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://example.org/thief-behaviour/ontology#Offender"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Naee789e7e2b9435fbd5ff89a2f3c0071">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://example.org/thief-behaviour/ontology#belongsToOffender"/>
+    <owl:cardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:cardinality>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#R_NoChance">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/thief-behaviour/ontology#RiskPerceptionLevel"/>
+    <rdfs:label xml:lang="en">No chance of capture</rdfs:label>
+    <tb:guideReference>Q65 option 3</tb:guideReference>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N76632188ee7048208ea06f0af7a9716d">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+    <owl:members rdf:nodeID="N3554d845ccbd47fd9051fcd9bef6e218"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#hasDependentChildren">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:label xml:lang="en">has dependent children</rdfs:label>
+    <rdfs:domain rdf:resource="https://example.org/thief-behaviour/ontology#Offender"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N8f40d82a09694cd1b3cd6993cd1ee881">
+    <rdf:first rdf:resource="https://example.org/thief-behaviour/ontology#DisposalMethod"/>
+    <rdf:rest rdf:nodeID="Nf2fb133041694ad991f7e8fbd2ff9e02"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#seeksItem">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">seeks item</rdfs:label>
+    <rdfs:comment xml:lang="en">Item reported as looked for / targeted.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://example.org/thief-behaviour/ontology#Account"/>
+    <rdfs:range rdf:resource="https://example.org/thief-behaviour/ontology#ItemCategory"/>
+    <rdfs:subPropertyOf rdf:resource="https://example.org/thief-behaviour/ontology#hasBehaviourConcept"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N2e9651a0a0d5489cacefda924cdf52b7">
+    <rdf:first rdf:resource="https://example.org/thief-behaviour/ontology#Evidence"/>
+    <rdf:rest rdf:nodeID="Na313fd4560094c6baf5abbff5f4703d0"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N4d99699267af4f41b29675e2b007026e">
+    <rdf:first rdf:resource="https://example.org/thief-behaviour/ontology#OffenceApproach"/>
+    <rdf:rest rdf:nodeID="N51fa11b5936e4fc89a8f07faff6a7cb1"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#SE_Incarceration">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/thief-behaviour/ontology#ExpectedSentence"/>
+    <rdfs:label xml:lang="en">Expected incarceration</rdfs:label>
+    <tb:guideReference>Q66 option 1</tb:guideReference>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#Motivation">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Motivation</rdfs:label>
+    <rdfs:comment xml:lang="en">Reason for committing a burglary (guide Q58, Q90).</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://example.org/thief-behaviour/ontology#BehaviouralConcept"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#MostRecentBurglaryAccount">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Most-recent-burglary account</rdfs:label>
+    <rdfs:comment xml:lang="en">Answers about the most recent undetected burglary (guide Part 3).</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://example.org/thief-behaviour/ontology#Account"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Na787741173d347888f2a748cba3286f7">
+    <rdf:first rdf:resource="https://example.org/thief-behaviour/ontology#RiskKnowledgeSource"/>
+    <rdf:rest rdf:nodeID="N8398adc257604ebeac87a6142cb1d116"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#SB_LivingAreaFirst">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/thief-behaviour/ontology#SearchOrder"/>
+    <rdfs:label xml:lang="en">Living area searched first</rdfs:label>
+    <tb:guideReference>Q64; &lt;Probe&gt;</tb:guideReference>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#expressesWorry">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">expresses worry</rdfs:label>
+    <rdfs:domain rdf:resource="https://example.org/thief-behaviour/ontology#Account"/>
+    <rdfs:range rdf:resource="https://example.org/thief-behaviour/ontology#WorryState"/>
+    <rdfs:subPropertyOf rdf:resource="https://example.org/thief-behaviour/ontology#hasBehaviourConcept"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ncb75040b99714fd6ac44126cc53ee079">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://example.org/thief-behaviour/ontology#evidenceType"/>
+    <owl:cardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:cardinality>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#ForcedEntry">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Forced entry</rdfs:label>
+    <rdfs:comment xml:lang="en">Entry by force.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://example.org/thief-behaviour/ontology#EntryMethod"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N2d28fe9210c34067b2fc6040a96c928c">
+    <rdf:first rdf:resource="https://example.org/thief-behaviour/ontology#MostRecentBurglaryAccount"/>
+    <rdf:rest rdf:nodeID="N3030865bb3274f95b8045086a71b5950"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#S_InsiderInformation">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/thief-behaviour/ontology#SurveillanceBehaviour"/>
+    <rdfs:label xml:lang="en">Used information from another person</rdfs:label>
+    <tb:guideReference>Q38 ('tipster'); &lt;Target&gt;</tb:guideReference>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#BehaviouralConcept">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Behavioural concept</rdfs:label>
+    <rdfs:comment xml:lang="en">Controlled-vocabulary concept describing something an interviewee reported.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#RiskPerceptionLevel">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Perceived chance of capture</rdfs:label>
+    <rdfs:comment xml:lang="en">Guide Q65, Q84-85.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://example.org/thief-behaviour/ontology#BehaviouralConcept"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N0dd14ed4c3584afeabeb0879979c6e9f">
+    <rdf:first rdf:resource="https://example.org/thief-behaviour/ontology#FirstBurglaryAccount"/>
+    <rdf:rest rdf:nodeID="N2d28fe9210c34067b2fc6040a96c928c"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#defaultRole">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/thief-behaviour/ontology#K_OwnExperience">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/thief-behaviour/ontology#RiskKnowledgeSource"/>
+    <rdfs:label xml:lang="en">Own experience</rdfs:label>
+    <tb:guideReference>Q86 option 1</tb:guideReference>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ne1a529e6c45e44eab78b8b40c4d175a3">
+    <rdf:first rdf:resource="https://example.org/thief-behaviour/ontology#EntryMethod"/>
+    <rdf:rest rdf:nodeID="Nba004698cce342d6b2dd2fa925175aa4"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N3030865bb3274f95b8045086a71b5950">
+    <rdf:first rdf:resource="https://example.org/thief-behaviour/ontology#TypicalApproachAccount"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N61e95428cfcc46a39cb9dfe69f291c52">
+    <rdf:first rdf:resource="https://example.org/thief-behaviour/ontology#SourceSegment"/>
+    <rdf:rest rdf:nodeID="N2e9651a0a0d5489cacefda924cdf52b7"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ncab6e52d9d874bc28f699650d3b874d9">
+    <rdf:first rdf:resource="https://example.org/thief-behaviour/ontology#Account"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nba004698cce342d6b2dd2fa925175aa4">
+    <rdf:first rdf:resource="https://example.org/thief-behaviour/ontology#EntryPoint"/>
+    <rdf:rest rdf:nodeID="N80cb3590940d4738828b59d4b2f476e2"/>
+  </rdf:Description>
+</rdf:RDF>

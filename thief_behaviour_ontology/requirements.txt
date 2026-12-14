@@ -1,0 +1,8 @@
+rdflib>=7.0
+owlrl>=6.0
+pyshacl>=0.26
+numpy
+scipy
+scikit-learn
+matplotlib
+# system: graphviz (the `dot` binary) for ontology diagrams

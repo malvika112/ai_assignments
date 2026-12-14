@@ -1,0 +1,707 @@
+{
+ "grouping_accepted": false,
+ "chosen_k": 2,
+ "silhouette": 0.194,
+ "scan": [
+  {
+   "k": 2,
+   "silhouette": 0.194,
+   "sizes": [
+    13,
+    7
+   ]
+  },
+  {
+   "k": 3,
+   "silhouette": 0.186,
+   "sizes": [
+    7,
+    7,
+    6
+   ]
+  },
+  {
+   "k": 4,
+   "silhouette": 0.175,
+   "sizes": [
+    7,
+    7,
+    4,
+    2
+   ]
+  },
+  {
+   "k": 5,
+   "silhouette": 0.156,
+   "sizes": [
+    7,
+    5,
+    4,
+    2,
+    2
+   ]
+  }
+ ],
+ "stability": {
+  "mean_ari_dimension_resampling": 0.821,
+  "ari_average_vs_complete": 0.211
+ },
+ "undefined_pairs": 0,
+ "clusters": [],
+ "exploratory": [
+  {
+   "id": 1,
+   "label": "Group 1",
+   "members": [
+    "S003",
+    "S007",
+    "S010",
+    "S015",
+    "S016",
+    "S017",
+    "S020"
+   ],
+   "distinguishing": [
+    {
+     "dim": "sentence",
+     "cid": "SE_Incarceration",
+     "label": "Expected incarceration",
+     "in_group": 0.86,
+     "outside": 0.0
+    },
+    {
+     "dim": "worry",
+     "cid": "W_Worried",
+     "label": "Worried",
+     "in_group": 1.0,
+     "outside": 0.23
+    },
+    {
+     "dim": "surveillance",
+     "cid": "S_ObservedProperty",
+     "label": "Observed the property",
+     "in_group": 0.57,
+     "outside": 0.0
+    },
+    {
+     "dim": "risk_level",
+     "cid": "R_CertainCapture",
+     "label": "Certain to be caught",
+     "in_group": 0.57,
+     "outside": 0.0
+    },
+    {
+     "dim": "cue_avoid",
+     "cid": "C_Locks",
+     "label": "Locks / storm windows",
+     "in_group": 0.57,
+     "outside": 0.0
+    },
+    {
+     "dim": "cue_seek",
+     "cid": "C_Cover",
+     "label": "Cover / concealment",
+     "in_group": 0.71,
+     "outside": 0.15
+    },
+    {
+     "dim": "substance",
+     "cid": "SU_Alcohol",
+     "label": "Alcohol use",
+     "in_group": 0.86,
+     "outside": 0.31
+    },
+    {
+     "dim": "approach",
+     "cid": "A_Planned",
+     "label": "Planned offence",
+     "in_group": 0.57,
+     "outside": 0.08
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "label": "Group 2",
+   "members": [
+    "S001",
+    "S002",
+    "S004",
+    "S005",
+    "S006",
+    "S008",
+    "S009",
+    "S011",
+    "S012",
+    "S013",
+    "S014",
+    "S018",
+    "S019"
+   ],
+   "distinguishing": [
+    {
+     "dim": "cue_seek",
+     "cid": "C_CloseToHome",
+     "label": "Close to home",
+     "in_group": 0.69,
+     "outside": 0.0
+    },
+    {
+     "dim": "worry",
+     "cid": "W_NotWorried",
+     "label": "Not worried",
+     "in_group": 0.62,
+     "outside": 0.0
+    },
+    {
+     "dim": "substance",
+     "cid": "SU_Drugs",
+     "label": "Illegal drug use",
+     "in_group": 0.62,
+     "outside": 0.0
+    },
+    {
+     "dim": "approach",
+     "cid": "A_Search",
+     "label": "Search offence (located a target)",
+     "in_group": 0.62,
+     "outside": 0.0
+    },
+    {
+     "dim": "surveillance",
+     "cid": "S_CheckedOccupancy",
+     "label": "Checked whether anyone was home",
+     "in_group": 0.62,
+     "outside": 0.14
+    }
+   ]
+  }
+ ],
+ "combos": [
+  {
+   "a": [
+    "item",
+    "I_Cash"
+   ],
+   "b": [
+    "knowledge",
+    "K_OthersExperience"
+   ],
+   "support": 8,
+   "lift": 1.27,
+   "label": "Cash + Experience of others"
+  },
+  {
+   "a": [
+    "knowledge",
+    "K_OthersExperience"
+   ],
+   "b": [
+    "search",
+    "SB_BedroomFirst"
+   ],
+   "support": 8,
+   "lift": 1.14,
+   "label": "Experience of others + Bedroom searched first"
+  },
+  {
+   "a": [
+    "search",
+    "SB_BedroomFirst"
+   ],
+   "b": [
+    "worry",
+    "W_Worried"
+   ],
+   "support": 7,
+   "lift": 1.4,
+   "label": "Bedroom searched first + Worried"
+  },
+  {
+   "a": [
+    "substance",
+    "SU_Alcohol"
+   ],
+   "b": [
+    "worry",
+    "W_Worried"
+   ],
+   "support": 7,
+   "lift": 1.4,
+   "label": "Alcohol use + Worried"
+  },
+  {
+   "a": [
+    "knowledge",
+    "K_OthersExperience"
+   ],
+   "b": [
+    "substance",
+    "SU_Drugs"
+   ],
+   "support": 7,
+   "lift": 1.25,
+   "label": "Experience of others + Illegal drug use"
+  },
+  {
+   "a": [
+    "knowledge",
+    "K_OthersExperience"
+   ],
+   "b": [
+    "worry",
+    "W_NotWorried"
+   ],
+   "support": 7,
+   "lift": 1.25,
+   "label": "Experience of others + Not worried"
+  },
+  {
+   "a": [
+    "disposal",
+    "D_DirectSale"
+   ],
+   "b": [
+    "knowledge",
+    "K_OthersExperience"
+   ],
+   "support": 7,
+   "lift": 1.11,
+   "label": "Sells directly + Experience of others"
+  },
+  {
+   "a": [
+    "knowledge",
+    "K_OthersExperience"
+   ],
+   "b": [
+    "worry",
+    "W_Worried"
+   ],
+   "support": 7,
+   "lift": 1.0,
+   "label": "Experience of others + Worried"
+  },
+  {
+   "a": [
+    "cue_seek",
+    "C_CloseToHome"
+   ],
+   "b": [
+    "risk_level",
+    "R_NoChance"
+   ],
+   "support": 6,
+   "lift": 2.22,
+   "label": "Close to home + No chance of capture"
+  },
+  {
+   "a": [
+    "sentence",
+    "SE_Incarceration"
+   ],
+   "b": [
+    "worry",
+    "W_Worried"
+   ],
+   "support": 6,
+   "lift": 2.0,
+   "label": "Expected incarceration + Worried"
+  },
+  {
+   "a": [
+    "item_reason",
+    "IR_Resale"
+   ],
+   "b": [
+    "worry",
+    "W_NotWorried"
+   ],
+   "support": 6,
+   "lift": 1.87,
+   "label": "Easy to resell + Not worried"
+  },
+  {
+   "a": [
+    "substance",
+    "SU_Drugs"
+   ],
+   "b": [
+    "worry",
+    "W_NotWorried"
+   ],
+   "support": 6,
+   "lift": 1.87,
+   "label": "Illegal drug use + Not worried"
+  },
+  {
+   "a": [
+    "cue_seek",
+    "C_Cover"
+   ],
+   "b": [
+    "worry",
+    "W_Worried"
+   ],
+   "support": 6,
+   "lift": 1.71,
+   "label": "Cover / concealment + Worried"
+  },
+  {
+   "a": [
+    "co_offending",
+    "CO_WithOthers"
+   ],
+   "b": [
+    "search",
+    "SB_BedroomFirst"
+   ],
+   "support": 6,
+   "lift": 1.71,
+   "label": "Works with others + Bedroom searched first"
+  },
+  {
+   "a": [
+    "disposal",
+    "D_TradeForDrugs"
+   ],
+   "b": [
+    "knowledge",
+    "K_OthersExperience"
+   ],
+   "support": 6,
+   "lift": 1.43,
+   "label": "Trades goods for drugs + Experience of others"
+  },
+  {
+   "a": [
+    "cue_seek",
+    "C_CloseToHome"
+   ],
+   "b": [
+    "search",
+    "SB_BedroomFirst"
+   ],
+   "support": 6,
+   "lift": 1.33,
+   "label": "Close to home + Bedroom searched first"
+  },
+  {
+   "a": [
+    "cue_seek",
+    "C_OccupantsAway"
+   ],
+   "b": [
+    "knowledge",
+    "K_OthersExperience"
+   ],
+   "support": 6,
+   "lift": 1.22,
+   "label": "Occupants away + Experience of others"
+  },
+  {
+   "a": [
+    "co_offending",
+    "CO_WithOthers"
+   ],
+   "b": [
+    "knowledge",
+    "K_OthersExperience"
+   ],
+   "support": 6,
+   "lift": 1.22,
+   "label": "Works with others + Experience of others"
+  },
+  {
+   "a": [
+    "search",
+    "SB_BedroomFirst"
+   ],
+   "b": [
+    "substance",
+    "SU_Alcohol"
+   ],
+   "support": 6,
+   "lift": 1.2,
+   "label": "Bedroom searched first + Alcohol use"
+  },
+  {
+   "a": [
+    "item_reason",
+    "IR_Resale"
+   ],
+   "b": [
+    "knowledge",
+    "K_OthersExperience"
+   ],
+   "support": 6,
+   "lift": 1.07,
+   "label": "Easy to resell + Experience of others"
+  },
+  {
+   "a": [
+    "cue_seek",
+    "C_CloseToHome"
+   ],
+   "b": [
+    "knowledge",
+    "K_OthersExperience"
+   ],
+   "support": 6,
+   "lift": 0.95,
+   "label": "Close to home + Experience of others"
+  },
+  {
+   "a": [
+    "knowledge",
+    "K_OthersExperience"
+   ],
+   "b": [
+    "surveillance",
+    "S_CheckedOccupancy"
+   ],
+   "support": 6,
+   "lift": 0.95,
+   "label": "Experience of others + Checked whether anyone was home"
+  },
+  {
+   "a": [
+    "approach",
+    "A_Search"
+   ],
+   "b": [
+    "sentence",
+    "SE_Probation"
+   ],
+   "support": 5,
+   "lift": 2.5,
+   "label": "Search offence (located a target) + Expected probation"
+  },
+  {
+   "a": [
+    "motivation",
+    "M_SubstanceInfluence"
+   ],
+   "b": [
+    "worry",
+    "W_NotWorried"
+   ],
+   "support": 5,
+   "lift": 2.5,
+   "label": "Influence of alcohol / drugs + Not worried"
+  },
+  {
+   "a": [
+    "risk_level",
+    "R_NoChance"
+   ],
+   "b": [
+    "substance",
+    "SU_Drugs"
+   ],
+   "support": 5,
+   "lift": 2.08,
+   "label": "No chance of capture + Illegal drug use"
+  }
+ ],
+ "absent": [
+  {
+   "a": [
+    "cue_seek",
+    "C_CloseToHome"
+   ],
+   "b": [
+    "sentence",
+    "SE_Incarceration"
+   ],
+   "expected": 2.7,
+   "label": "Close to home + Expected incarceration"
+  },
+  {
+   "a": [
+    "motivation",
+    "M_SubstanceInfluence"
+   ],
+   "b": [
+    "worry",
+    "W_Worried"
+   ],
+   "expected": 2.5,
+   "label": "Influence of alcohol / drugs + Worried"
+  },
+  {
+   "a": [
+    "approach",
+    "A_Search"
+   ],
+   "b": [
+    "sentence",
+    "SE_Incarceration"
+   ],
+   "expected": 2.4,
+   "label": "Search offence (located a target) + Expected incarceration"
+  },
+  {
+   "a": [
+    "sentence",
+    "SE_Incarceration"
+   ],
+   "b": [
+    "substance",
+    "SU_Drugs"
+   ],
+   "expected": 2.4,
+   "label": "Expected incarceration + Illegal drug use"
+  },
+  {
+   "a": [
+    "sentence",
+    "SE_Incarceration"
+   ],
+   "b": [
+    "worry",
+    "W_NotWorried"
+   ],
+   "expected": 2.4,
+   "label": "Expected incarceration + Not worried"
+  },
+  {
+   "a": [
+    "approach",
+    "A_Planned"
+   ],
+   "b": [
+    "substance",
+    "SU_Drugs"
+   ],
+   "expected": 2.0,
+   "label": "Planned offence + Illegal drug use"
+  },
+  {
+   "a": [
+    "approach",
+    "A_Planned"
+   ],
+   "b": [
+    "worry",
+    "W_NotWorried"
+   ],
+   "expected": 2.0,
+   "label": "Planned offence + Not worried"
+  },
+  {
+   "a": [
+    "approach",
+    "A_Search"
+   ],
+   "b": [
+    "knowledge",
+    "K_OwnExperience"
+   ],
+   "expected": 2.0,
+   "label": "Search offence (located a target) + Own experience"
+  },
+  {
+   "a": [
+    "disposal",
+    "D_Fence"
+   ],
+   "b": [
+    "entry_point",
+    "EP_RearOrSide"
+   ],
+   "expected": 2.0,
+   "label": "Sells to a fence + Rear or side of dwelling"
+  },
+  {
+   "a": [
+    "disposal",
+    "D_Fence"
+   ],
+   "b": [
+    "substance",
+    "SU_Drugs"
+   ],
+   "expected": 2.0,
+   "label": "Sells to a fence + Illegal drug use"
+  }
+ ],
+ "rare": [
+  {
+   "feature": [
+    "cue_avoid",
+    "C_Passersby"
+   ],
+   "label": "Passers-by",
+   "offenders": [
+    "S005"
+   ]
+  },
+  {
+   "feature": [
+    "motivation",
+    "M_Expressive"
+   ],
+   "label": "Expressive (excitement)",
+   "offenders": [
+    "S018"
+   ]
+  },
+  {
+   "feature": [
+    "risk_level",
+    "R_DidNotThink"
+   ],
+   "label": "Did not think about it",
+   "offenders": [
+    "S012"
+   ]
+  },
+  {
+   "feature": [
+    "surveillance",
+    "S_InsiderInformation"
+   ],
+   "label": "Used information from another person",
+   "offenders": [
+    "S010"
+   ]
+  }
+ ],
+ "outliers": [
+  [
+   "S015",
+   0.19606280751706573
+  ],
+  [
+   "S010",
+   0.19627847915366248
+  ],
+  [
+   "S005",
+   0.19719667706184735
+  ]
+ ],
+ "labels": {
+  "S001": 2,
+  "S002": 2,
+  "S003": 1,
+  "S004": 2,
+  "S005": 2,
+  "S006": 2,
+  "S007": 1,
+  "S008": 2,
+  "S009": 2,
+  "S010": 1,
+  "S011": 2,
+  "S012": 2,
+  "S013": 2,
+  "S014": 2,
+  "S015": 1,
+  "S016": 1,
+  "S017": 1,
+  "S018": 2,
+  "S019": 2,
+  "S020": 1
+ }
+}
